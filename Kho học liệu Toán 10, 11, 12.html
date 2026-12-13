@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kho học liệu Toán 10, 11, 12</title>
+<meta name="claude:search" content="Trang mẫu kho học liệu Toán cho học sinh THPT khối 10, 11, 12. Học sinh chọn khối, xem từng chương với nội dung, slide, bài tập PDF và đề trắc nghiệm online, cùng các đề kiểm tra giữa kỳ và cuối kỳ. Giao diện giống trang vở kẻ ô li, có bài trắc nghiệm thử.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap">
+<style>
+:root{--bg:#F1F5F9;--grid:#DCE5EE;--ink:#14304D;--muted:#52667B;--card:#fff;--line:#C6D3E0;--accent:#B83226;--on-accent:#fff;--soft:#E4ECF4;--ok:#1E7A4D;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1A26;--grid:#1A2938;--ink:#E3ECF5;--muted:#93A5B8;--card:#162333;--line:#2B3E52;--accent:#F0705F;--on-accent:#1A0B08;--soft:#1D2D3F;--ok:#5FD39A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1A26;--grid:#1A2938;--ink:#E3ECF5;--muted:#93A5B8;--card:#162333;--line:#2B3E52;--accent:#F0705F;--on-accent:#1A0B08;--soft:#1D2D3F;--ok:#5FD39A;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font:400 16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;min-height:100vh}
+main{max-width:760px;margin:0 auto;padding:28px 20px 56px 34px;position:relative}
+main::before{content:"";position:absolute;left:18px;top:0;bottom:0;width:2px;background:var(--accent);opacity:.55}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.2;margin:0}
+h1{font-size:clamp(28px,7vw,40px);font-weight:700}
+.sub{color:var(--muted);margin:10px 0 28px;max-width:46ch}
+.grades{display:grid;gap:14px}
+.g{display:flex;align-items:center;gap:18px;padding:18px 20px;background:var(--card);border:1.5px solid var(--ink);border-radius:6px;text-decoration:none;color:inherit;box-shadow:5px 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.g:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
+.g b{font:700 58px/1 "Source Serif 4",Georgia,serif;min-width:84px;color:var(--accent)}
+.g span{display:block;color:var(--muted);font-size:14px}
+.g strong{font-weight:600;font-size:17px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.back{display:inline-block;margin-bottom:14px;color:var(--muted);text-decoration:none;font-size:14px}
+.back:hover{color:var(--ink)}
+.tabs{display:flex;gap:8px;margin:20px 0 18px}
+.tabs a{padding:8px 16px;border:1.5px solid var(--ink);border-radius:999px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px;background:var(--card)}
+.tabs a[aria-current="page"]{background:var(--ink);color:var(--bg)}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;margin-bottom:10px}
+summary{cursor:pointer;padding:14px 16px;font-weight:600;list-style:none;display:flex;gap:12px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary .n{font:700 22px/1 "Source Serif 4",Georgia,serif;color:var(--accent);min-width:28px}
+summary::after{content:"+";margin-left:auto;color:var(--muted);font-size:20px}
+details[open] summary::after{content:"–"}
+.rows{border-top:1px solid var(--line);padding:4px 16px 10px}
+.row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);flex-wrap:wrap}
+.row:last-child{border-bottom:0}
+.row .t{flex:1;min-width:120px}
+.row small{display:block;color:var(--muted);font-size:13px}
+button.b{font:500 14px/1 "Be Vietnam Pro",system-ui,sans-serif;padding:9px 13px;border-radius:6px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button.b:hover{background:var(--soft)}
+button.p{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+button.p:hover{filter:brightness(1.08);background:var(--accent)}
+h2.k{font-size:20px;margin:26px 0 10px}
+.note{margin-top:30px;padding:12px 14px;background:var(--soft);border-left:3px solid var(--accent);font-size:14px;color:var(--muted);border-radius:0 6px 6px 0}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:6px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:30;max-width:90vw}
+#toast.on{opacity:1}
+#ov{position:fixed;inset:0;background:rgba(10,20,30,.6);display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 14px calc(16px + env(safe-area-inset-bottom,0px));z-index:20}
+#ov.on{display:flex}
+.modal{background:var(--card);border:1.5px solid var(--ink);border-radius:8px;max-width:560px;width:100%;padding:20px}
+.modal h3{font-size:22px;margin-bottom:4px}
+fieldset{border:0;padding:0;margin:18px 0}
+legend{font-weight:600;margin-bottom:6px;padding:0}
+label.o{display:flex;gap:10px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:6px;margin-bottom:6px;cursor:pointer}
+label.o:has(input:checked){border-color:var(--accent);background:var(--soft)}
+.info{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin:14px 0}
+.info input{font:inherit;padding:9px 10px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+.res{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--soft);border-left:3px solid var(--ok)}
+.bar{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+@media (max-width:420px){.g b{font-size:46px;min-width:68px}.info{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<div id="toast" role="status"></div>
+<div id="ov" role="dialog" aria-modal="true" aria-label="Làm bài trắc nghiệm"><div class="modal" id="modal"></div></div>
+<script>
+var CAT={
+10:["Mệnh đề và tập hợp","Bất phương trình và hệ bất phương trình bậc nhất hai ẩn","Hệ thức lượng trong tam giác","Vectơ","Các số đặc trưng của mẫu số liệu không ghép nhóm","Hàm số, đồ thị và ứng dụng","Phương pháp tọa độ trong mặt phẳng","Đại số tổ hợp","Tính xác suất theo định nghĩa cổ điển"],
+11:["Hàm số lượng giác và phương trình lượng giác","Dãy số. Cấp số cộng và cấp số nhân","Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm","Quan hệ song song trong không gian","Giới hạn. Hàm số liên tục","Hàm số mũ và hàm số lôgarit","Quan hệ vuông góc trong không gian","Các quy tắc tính xác suất","Đạo hàm"],
+12:["Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số","Vectơ và hệ trục tọa độ trong không gian","Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm","Nguyên hàm. Tích phân","Phương trình mặt phẳng, đường thẳng, mặt cầu trong không gian","Xác suất có điều kiện"]};
+var KT=["Giữa kỳ 1","Cuối kỳ 1","Giữa kỳ 2","Cuối kỳ 2"];
+var QS=[
+{q:"Đạo hàm của hàm số f(x) = x³ là",o:["x²","3x²","3x","x³/3"],a:1},
+{q:"Một nguyên hàm của hàm số f(x) = 2x là",o:["2","x + 1","x²","2x²"],a:2},
+{q:"Hàm số y = −x² + 4x đạt giá trị lớn nhất tại x bằng",o:["0","2","4","−2"],a:1}];
+var app=document.getElementById("app");
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fileRow(t,sub,btns){return '<div class="row"><div class="t">'+esc(t)+(sub?'<small>'+esc(sub)+'</small>':'')+'</div>'+btns+'</div>'}
+var PDF='<button class="b" data-demo>Tải PDF</button>';
+var ON=function(t){return '<button class="b p" data-quiz="'+esc(t)+'">Làm online</button>'};
+function home(){
+ var h='<h1>Kho học liệu Toán</h1><p class="sub">Chọn khối lớp để xem nội dung, slide, bài tập và đề kiểm tra.</p><div class="grades">';
+ [10,11,12].forEach(function(k){h+='<a class="g" href="#khoi-'+k+'"><b>'+k+'</b><div><strong>Toán lớp '+k+'</strong><span>'+CAT[k].length+' chương và 4 kỳ kiểm tra</span></div></a>'});
+ h+='</div><div class="note">Đây là bản mẫu để xem bố cục. Tên chương theo sách Toán Kết nối tri thức với cuộc sống; các file tải về chỉ là ví dụ.</div>';
+ app.innerHTML=h}
+function grade(k,kt){
+ var h='<a class="back" href="#">‹ Chọn khối khác</a><h1>Toán lớp '+k+'</h1><nav class="tabs" aria-label="Mục">'+
+ '<a href="#khoi-'+k+'"'+(kt?'':' aria-current="page"')+'>Theo chương</a><a href="#khoi-'+k+'-kiem-tra"'+(kt?' aria-current="page"':'')+'>Kiểm tra</a></nav>';
+ if(!kt){
+  CAT[k].forEach(function(c,i){
+   var t='Lớp '+k+', chương '+(i+1);
+   h+='<details><summary><span class="n">'+(i+1)+'</span>'+esc(c)+'</summary><div class="rows">'+
+   fileRow('Nội dung bài học','PDF',PDF)+fileRow('Slide bài giảng','PDF',PDF)+fileRow('Bài tập','PDF, có đáp án sau khi nộp',PDF)+
+   fileRow('Trắc nghiệm theo chương','Chấm tự động, gửi điểm cho giáo viên',ON(t))+'</div></details>'});
+ }else{
+  KT.forEach(function(n,j){
+   h+='<h2 class="k">'+n+'</h2><details'+(j===0?' open':'')+'><summary>3 đề</summary><div class="rows">';
+   for(var d=1;d<=3;d++)h+=fileRow('Đề '+d,'',PDF+ON('Lớp '+k+', '+n.toLowerCase()+', đề '+d));
+   h+='</div></details>'});
+ }
+ app.innerHTML=h}
+function route(){
+ var m=/^#khoi-(10|11|12)(-kiem-tra)?$/.exec(location.hash);
+ if(m)grade(+m[1],!!m[2]);else home();
+ window.scrollTo(0,0)}
+function toast(t){var e=document.getElementById("toast");e.textContent=t;e.className="on";clearTimeout(toast.h);toast.h=setTimeout(function(){e.className=""},2400)}
+function openQuiz(title){
+ var h='<h3>Trắc nghiệm thử</h3><div style="color:var(--muted);font-size:14px">'+esc(title)+'</div><div class="info"><input id="hten" placeholder="Họ và tên" aria-label="Họ và tên"><input id="hlop" placeholder="Lớp" aria-label="Lớp"></div>';
+ QS.forEach(function(q,i){
+  h+='<fieldset><legend>Câu '+(i+1)+'. '+esc(q.q)+'</legend>';
+  q.o.forEach(function(o,j){h+='<label class="o"><input type="radio" name="q'+i+'" value="'+j+'"> '+esc(o)+'</label>'});
+  h+='</fieldset>'});
+ h+='<div id="res"></div><div class="bar"><button class="b" data-close>Đóng</button><button class="b p" id="nop">Nộp bài</button></div>';
+ document.getElementById("modal").innerHTML=h;
+ document.getElementById("ov").className="on";
+ document.getElementById("nop").onclick=function(){
+  var ten=document.getElementById("hten").value.trim(),s=0,thieu=0;
+  QS.forEach(function(q,i){var c=document.querySelector('input[name="q'+i+'"]:checked');if(!c)thieu++;else if(+c.value===q.a)s++});
+  var r=document.getElementById("res");
+  if(!ten){r.innerHTML='<div class="res" style="border-color:var(--accent)">Hãy nhập họ và tên trước khi nộp bài.</div>';return}
+  if(thieu){r.innerHTML='<div class="res" style="border-color:var(--accent)">Bạn còn '+thieu+' câu chưa chọn đáp án.</div>';return}
+  r.innerHTML='<div class="res"><b>'+esc(ten)+': '+s+'/'+QS.length+' câu đúng.</b><br>Ở bản thật, điểm và thời gian làm bài được gửi về Google Sheet của giáo viên.</div>';
+  this.disabled=true}}
+function closeQuiz(){document.getElementById("ov").className=""}
+document.addEventListener("click",function(e){
+ var t=e.target.closest("[data-quiz],[data-demo],[data-close]");
+ if(!t){if(e.target.id==="ov")closeQuiz();return}
+ if(t.hasAttribute("data-quiz"))openQuiz(t.getAttribute("data-quiz"));
+ else if(t.hasAttribute("data-close"))closeQuiz();
+ else toast("Bản mẫu: chưa gắn file PDF thật.")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeQuiz()});
+window.addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
