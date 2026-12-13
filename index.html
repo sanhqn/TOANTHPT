@@ -42,10 +42,10 @@ details[open] summary::after{content:"–"}
 .row:last-child{border-bottom:0}
 .row .t{flex:1;min-width:120px}
 .row small{display:block;color:var(--muted);font-size:13px}
-button.b{font:500 14px/1 "Be Vietnam Pro",system-ui,sans-serif;padding:9px 13px;border-radius:6px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
-button.b:hover{background:var(--soft)}
-button.p{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-button.p:hover{filter:brightness(1.08);background:var(--accent)}
+.b{display:inline-block;text-decoration:none;font:500 14px/1 "Be Vietnam Pro",system-ui,sans-serif;padding:9px 13px;border-radius:6px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.b:hover{background:var(--soft)}
+.p{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.p:hover{filter:brightness(1.08);background:var(--accent)}
 h2.k{font-size:20px;margin:26px 0 10px}
 .note{margin-top:30px;padding:12px 14px;background:var(--soft);border-left:3px solid var(--accent);font-size:14px;color:var(--muted);border-radius:0 6px 6px 0}
 #toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:6px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:30;max-width:90vw}
@@ -87,6 +87,33 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp
 function fileRow(t,sub,btns){return '<div class="row"><div class="t">'+esc(t)+(sub?'<small>'+esc(sub)+'</small>':'')+'</div>'+btns+'</div>'}
 var PDF='<button class="b" data-demo>Tải PDF</button>';
 var ON=function(t){return '<button class="b p" data-quiz="'+esc(t)+'">Làm online</button>'};
+/* ===== TỰ NHẬN TÀI LIỆU THEO TÊN FILE =====
+   Chỉ cần upload file PDF vào repo, đặt tên đúng quy ước, trang tự hiện (không sửa code):
+   Đề kiểm tra:  pdf/12/gk1-de1.pdf, gk1-de2.pdf ...   (kỳ: gk1, ck1, gk2, ck2; số cuối là mã đề)
+                 kiểu cũ L12-CK1-001.pdf cũng được nhận
+   Theo chương:  pdf/12/c1-noidung.pdf, c1-slide.pdf, c1-bt1.pdf, c1-bt2.pdf ...  (c1 = chương 1)
+   File đặc biệt không theo quy ước: thêm vào EXTRA, ví dụ EXTRA["12-ck1"]=seq("pdf/12/ck1-moi",3); */
+var KC=["gk1","ck1","gk2","ck2"],MAXN=12,EXTRA={};
+function seq(p,n,lb){var r=[];for(var i=1;i<=n;i++)r.push([(lb||"Đề ")+i,p+i+".pdf"]);return r}
+function ex(u){return fetch(encodeURI(u),{method:"HEAD",cache:"no-cache"}).then(function(r){return r.ok}).catch(function(){return false})}
+function one(u,lb){return ex(u).then(function(ok){return ok?[[lb,u]]:[]})}
+function probe(tpl,lb){var ps=[];for(var i=1;i<=MAXN;i++)ps.push(ex(tpl.replace("{n}",i)));
+ return Promise.all(ps).then(function(o){var r=[];o.forEach(function(ok,i){if(ok)r.push([lb+(i+1),tpl.replace("{n}",i+1)])});return r})}
+function flat(a){return [].concat.apply([],a)}
+function findChapter(k,c){var b="pdf/"+k+"/c"+c+"-";
+ return Promise.all([one(b+"noidung.pdf","Nội dung bài học"),one(b+"slide.pdf","Slide bài giảng"),probe(b+"bt{n}.pdf","Bài tập ")]).then(flat)}
+function findExam(k,ky){
+ return Promise.all([probe("pdf/"+k+"/"+ky+"-de{n}.pdf","Đề "),probe("L"+k+"-"+ky.toUpperCase()+"-00{n}.pdf","Đề ")]).then(flat)}
+function act(u){return '<a class="b" href="'+u+'" target="_blank" rel="noopener">Xem</a><a class="b p" href="'+u+'" download>Tải</a>'}
+function listRows(l){
+ if(!l||!l.length)return '<div class="row"><div class="t"><small>Chưa có tài liệu</small></div></div>';
+ return l.map(function(f){return fileRow(f[0],'PDF',act(encodeURI(f[1])))}).join('')}
+function load(d){
+ if(d.dataset.done)return;d.dataset.done="1";
+ var k=d.dataset.k,x=d.dataset.x,slot=d.querySelector(".slot");
+ (d.dataset.t==="c"?findChapter(k,x):findExam(k,x)).then(function(l){
+  var seen={};l=l.concat(EXTRA[k+"-"+x]||[]).filter(function(f){if(seen[f[1]])return false;seen[f[1]]=1;return true});
+  slot.innerHTML=listRows(l)})}
 function home(){
  var h='<div class="brand">'+logo(0)+'<div><h1>Kho học liệu Toán</h1></div></div><p class="sub">Chọn khối lớp để xem nội dung, slide, bài tập và đề kiểm tra.</p><div class="grades">';
  [10,11,12].forEach(function(k){h+='<a class="g" href="#khoi-'+k+'"><b>'+k+'</b><div><strong>Toán lớp '+k+'</strong><span>'+CAT[k].length+' chương và 4 kỳ kiểm tra</span></div></a>'});
@@ -95,19 +122,18 @@ function home(){
 function grade(k,kt){
  var h='<a class="back" href="#">'+logo(1)+'‹ Về trang chủ</a><h1>Toán lớp '+k+'</h1><nav class="tabs" aria-label="Mục">'+
  '<a href="#khoi-'+k+'"'+(kt?'':' aria-current="page"')+'>Theo chương</a><a href="#khoi-'+k+'-kiem-tra"'+(kt?' aria-current="page"':'')+'>Kiểm tra</a></nav>';
+ var wait='<div class="slot"><div class="row"><div class="t"><small>Đang tìm tài liệu…</small></div></div></div>';
  if(!kt){
   CAT[k].forEach(function(c,i){
-   var t='Lớp '+k+', chương '+(i+1);
-   h+='<details><summary><span class="n">'+(i+1)+'</span>'+esc(c)+'</summary><div class="rows">'+
-   fileRow('Nội dung bài học','PDF',PDF)+fileRow('Slide bài giảng','PDF',PDF)+fileRow('Bài tập','PDF, có đáp án sau khi nộp',PDF)+
-   fileRow('Trắc nghiệm theo chương','Chấm tự động, gửi điểm cho giáo viên',ON(t))+'</div></details>'});
+   h+='<details data-t="c" data-k="'+k+'" data-x="'+(i+1)+'"><summary><span class="n">'+(i+1)+'</span>'+esc(c)+'</summary><div class="rows">'+wait+
+   fileRow('Trắc nghiệm theo chương','Chấm tự động, gửi điểm cho giáo viên',ON('Lớp '+k+', chương '+(i+1)))+'</div></details>'});
  }else{
   KT.forEach(function(n,j){
-   h+='<h2 class="k">'+n+'</h2><details'+(j===0?' open':'')+'><summary>3 đề</summary><div class="rows">';
-   for(var d=1;d<=3;d++)h+=fileRow('Đề '+d,'',PDF+ON('Lớp '+k+', '+n.toLowerCase()+', đề '+d));
-   h+='</div></details>'});
+   h+='<h2 class="k">'+n+'</h2><details data-t="t" data-k="'+k+'" data-x="'+KC[j]+'"'+(j===0?' open':'')+'><summary>Danh sách đề</summary><div class="rows">'+wait+
+   fileRow('Đề trắc nghiệm online','Chấm tự động, gửi điểm cho giáo viên',ON('Lớp '+k+', '+n.toLowerCase()))+'</div></details>'});
  }
- app.innerHTML=h}
+ app.innerHTML=h;
+ app.querySelectorAll("details").forEach(function(d){if(d.open)load(d);d.addEventListener("toggle",function(){if(d.open)load(d)})})}
 function route(h){
  h=typeof h==="string"?h:location.hash;
  var m=/^#khoi-(10|11|12)(-kiem-tra)?$/.exec(h);
