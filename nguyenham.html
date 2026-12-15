@@ -85,7 +85,9 @@ const daNoiApi = /^https:\/\/script\.google\.com\//.test(API_URL);
 /* ============================================================== */
 
 const $ = id => document.getElementById(id);
-const de = (new URLSearchParams(location.search).get("de") || "").replace(/[^a-z0-9-]/gi, "");
+/* Mã đề lấy từ ?de=... ; nếu không có thì lấy theo tên chính file này (nguyen-ham.html -> nguyen-ham.json) */
+const de = (new URLSearchParams(location.search).get("de") || "").replace(/[\/\\]/g, "") ||
+  decodeURIComponent((location.pathname.split("/").pop() || "").replace(/\.html?$/i, ""));
 let ban, dsCau = [], chon = {}, t0 = 0, timer = null, daNhac = false;
 
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -95,11 +97,14 @@ const hien = id => ["s2", "s3"].forEach(s => $(s).hidden = s !== id);
 
 async function init() {
   if (!de) { $("tt").textContent = "Thiếu mã đề"; $("mt").textContent = "Hãy mở trang này từ danh sách đề."; return; }
-  try {
-    const r = await fetch("ngan-hang/" + de + ".json", { cache: "no-cache" });
-    if (!r.ok) throw 0;
-    ban = await r.json();
-  } catch (e) { $("tt").textContent = "Không tải được đề"; $("mt").textContent = "Kiểm tra file ngan-hang/" + de + ".json đã có trong repo chưa."; return; }
+  const duong = ["ngan-hang/" + de + ".json", de + ".json"];
+  for (const d of duong) {
+    try {
+      const r = await fetch(d.split("/").map(encodeURIComponent).join("/"), { cache: "no-cache" });
+      if (r.ok) { ban = await r.json(); break; }
+    } catch (e) {}
+  }
+  if (!ban) { $("tt").textContent = "Không tải được đề"; $("mt").textContent = "Không thấy file đề. Đã thử: " + duong.join(" và ") + ". Hãy kiểm tra file .json đã upload cùng thư mục với trang này chưa, và tên có khớp không."; return; }
   const n = Math.min(ban.soCau || 10, ban.cauHoi.length);
   document.title = ban.tieuDe;
   $("tt").textContent = ban.tieuDe;
