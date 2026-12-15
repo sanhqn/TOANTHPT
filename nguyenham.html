@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Làm bài trắc nghiệm</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<style>
+:root{--paper:#f4f9ff;--grid:#d8e8f8;--ink:#14213d;--card:#fff;--line:#cddcee;--mute:#566884;--accent:#2f45d6;--on:#fff;--ok:#16803c;--bad:#c62f26}
+@media(prefers-color-scheme:dark){:root{--paper:#0d1425;--grid:#18233f;--ink:#eaf0ff;--card:#15203a;--line:#2a3b63;--mute:#a1b2d4;--accent:#93a7ff;--on:#0d1425;--ok:#4ade80;--bad:#ff8a80}}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+body{margin:0;font:400 16px/1.6 'Be Vietnam Pro',system-ui,sans-serif;color:var(--ink);background-color:var(--paper);
+background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+body::before{content:"";display:block;height:8px;background:linear-gradient(90deg,#19c37d 0 33.3%,#ff7a1a 33.3% 66.6%,#5b7cfa 66.6%)}
+.wrap{max-width:820px;margin:0 auto;padding:22px 16px 90px}
+.back{color:var(--mute);text-decoration:none;font-size:14px}
+h1{font-size:clamp(24px,5vw,34px);font-weight:800;margin:10px 0 4px;line-height:1.25}
+.sub{color:var(--mute);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:12px;padding:16px;margin-bottom:14px}
+.f{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin:12px 0 16px}
+@media(max-width:520px){.f{grid-template-columns:1fr}}
+label.in{display:block;font-size:13.5px;font-weight:600;color:var(--mute)}
+input[type=text]{font:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);width:100%;margin-top:4px}
+input[type=text]:focus{border-color:var(--accent);outline:none}
+.btn{font:inherit;font-weight:700;padding:11px 22px;border-radius:10px;border:2px solid var(--accent);background:var(--accent);color:var(--on);cursor:pointer}
+.btn.line{background:transparent;color:var(--accent)}
+.btn:disabled{opacity:.6;cursor:default}
+.btn:focus-visible,input:focus-visible{outline:3px solid #ffd84d;outline-offset:2px}
+#bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:14px;box-shadow:0 4px 12px rgba(20,33,61,.12)}
+#bar b{font-variant-numeric:tabular-nums}
+.cau h3{margin:0 0 6px;font-size:15px;color:var(--accent)}
+.q{margin-bottom:10px;overflow-x:auto}
+.op{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;margin-bottom:8px;cursor:pointer;overflow-x:auto}
+.op:hover{border-color:var(--accent)}
+.op input{margin-top:7px;accent-color:var(--accent);flex:none}
+.op .L{font-weight:800;min-width:22px;color:var(--accent);flex:none}
+.op:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--card))}
+.rv .op{cursor:default}
+.op.dung{border-color:var(--ok)!important;background:color-mix(in srgb,var(--ok) 15%,var(--card))!important}
+.op.sai{border-color:var(--bad)!important;background:color-mix(in srgb,var(--bad) 13%,var(--card))!important}
+.cau.d{border-left-color:var(--ok)}.cau.s{border-left-color:var(--bad)}
+.cau.d h3{color:var(--ok)}.cau.s h3{color:var(--bad)}
+.big{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.so{font-size:56px;font-weight:800;line-height:1;color:var(--accent)}
+.so small{font-size:24px;color:var(--mute);font-weight:600}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;background:var(--ink);color:var(--paper);padding:11px 16px;border-radius:10px;font-size:14.5px;max-width:92vw;z-index:20;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="./">‹ Về trang chủ</a>
+  <h1 id="tt">Đang tải đề…</h1>
+  <p class="sub" id="mt"></p>
+
+  <section id="s2" hidden>
+    <div class="card" id="cau-hinh" hidden style="border-left-color:var(--bad)"><b>Chưa nối với Apps Script.</b> Bạn vẫn xem được đề nhưng chưa nộp bài được. Hãy dán link Web app vào <code>API_URL</code> trong file <code>lam-bai.html</code>.</div>
+    <div class="card">
+      <b>Thông tin học sinh</b>
+      <div class="f">
+        <label class="in">Họ và tên<input type="text" id="ten" autocomplete="name"></label>
+        <label class="in">Lớp<input type="text" id="lop" autocomplete="off"></label>
+      </div>
+    </div>
+    <div id="bar"><span>Đã chọn <b id="dc">0</b>/<b id="tong">0</b></span><span>Thời gian <b id="tg">00:00</b></span><button class="btn" id="nop">Nộp bài</button></div>
+    <div id="ds"></div>
+  </section>
+
+  <section id="s3" hidden>
+    <div class="card big" id="kq"></div>
+    <div id="rv" class="rv"></div>
+    <button class="btn line" id="lai">Làm đề mới</button>
+  </section>
+</div>
+<div id="toast" hidden></div>
+
+<script>
+/* ===== CẤU HÌNH: dán link Web app của Apps Script vào đây ===== */
+const API_URL = "DÁN_LINK_APPS_SCRIPT_VÀO_ĐÂY";
+const daNoiApi = /^https:\/\/script\.google\.com\//.test(API_URL);
+/* ============================================================== */
+
+const $ = id => document.getElementById(id);
+const de = (new URLSearchParams(location.search).get("de") || "").replace(/[^a-z0-9-]/gi, "");
+let ban, dsCau = [], chon = {}, t0 = 0, timer = null, daNhac = false;
+
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const math = el => { if (window.renderMathInElement) renderMathInElement(el, { delimiters: [{ left: "\\(", right: "\\)", display: false }, { left: "\\[", right: "\\]", display: true }], throwOnError: false }); };
+function msg(t) { const e = $("toast"); e.textContent = t; e.hidden = false; clearTimeout(msg.h); msg.h = setTimeout(() => e.hidden = true, 7000); }
+const hien = id => ["s2", "s3"].forEach(s => $(s).hidden = s !== id);
+
+async function init() {
+  if (!de) { $("tt").textContent = "Thiếu mã đề"; $("mt").textContent = "Hãy mở trang này từ danh sách đề."; return; }
+  try {
+    const r = await fetch("ngan-hang/" + de + ".json", { cache: "no-cache" });
+    if (!r.ok) throw 0;
+    ban = await r.json();
+  } catch (e) { $("tt").textContent = "Không tải được đề"; $("mt").textContent = "Kiểm tra file ngan-hang/" + de + ".json đã có trong repo chưa."; return; }
+  const n = Math.min(ban.soCau || 10, ban.cauHoi.length);
+  document.title = ban.tieuDe;
+  $("tt").textContent = ban.tieuDe;
+  $("mt").textContent = "Đề gồm " + n + " câu, rút ngẫu nhiên từ ngân hàng " + ban.cauHoi.length + " câu. Mỗi lần làm là một đề khác nhau.";
+  try { const h = JSON.parse(localStorage.getItem("hs") || "{}"); $("ten").value = h.ten || ""; $("lop").value = h.lop || ""; } catch (e) {}
+  batDau();
+}
+
+function theCau(c, i) {
+  return `<article class="card cau" id="c${i}"><h3>Câu ${i + 1}</h3><div class="q">${c.q}</div>` +
+    c.opts.map((o, j) => `<label class="op"><input type="radio" name="q${i}" value="${o.goc}"><span class="L">${"ABCD"[j]}.</span><span class="t">${o.t}</span></label>`).join("") + `</article>`;
+}
+
+function batDau() {
+  $("cau-hinh").hidden = daNoiApi;
+  const n = Math.min(ban.soCau || 10, ban.cauHoi.length);
+  dsCau = shuffle(ban.cauHoi).slice(0, n).map(c => {
+    const opts = c.a.map((t, i) => ({ goc: "ABCD"[i], t }));
+    return { id: c.id, q: c.q, opts: ban.tronDapAn === false ? opts : shuffle(opts) };
+  });
+  chon = {}; daNhac = false;
+  $("ds").innerHTML = dsCau.map(theCau).join("");
+  $("tong").textContent = n; $("dc").textContent = 0;
+  $("nop").disabled = false; $("nop").textContent = "Nộp bài";
+  hien("s2"); math($("ds")); window.scrollTo(0, 0);
+  t0 = Date.now(); chayGio();
+}
+
+function chayGio() {
+  clearInterval(timer);
+  const tick = () => { const s = Math.floor((Date.now() - t0) / 1000); $("tg").textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); };
+  tick(); timer = setInterval(tick, 1000);
+}
+
+$("ds").addEventListener("change", e => {
+  const m = /^q(\d+)$/.exec(e.target.name || ""); if (!m) return;
+  chon[dsCau[+m[1]].id] = e.target.value;
+  $("dc").textContent = Object.keys(chon).length;
+});
+
+async function nop() {
+  const ten = $("ten").value.trim(), lop = $("lop").value.trim();
+  if (!ten || !lop) { msg("Hãy nhập họ tên và lớp ở đầu trang trước khi nộp bài."); $("ten").scrollIntoView({ behavior: "smooth", block: "center" }); $("ten").focus(); return; }
+  if (!daNoiApi) { msg("Trang chưa nối với Apps Script nên chưa nộp được. Hãy dán link Web app vào API_URL."); return; }
+  try { localStorage.setItem("hs", JSON.stringify({ ten, lop })); } catch (e) {}
+  const thieu = dsCau.filter(c => !chon[c.id]).length;
+  if (thieu && !daNhac) { daNhac = true; msg("Còn " + thieu + " câu chưa chọn. Bấm “Nộp bài” lần nữa nếu muốn nộp luôn."); return; }
+  clearInterval(timer);
+  const giay = Math.round((Date.now() - t0) / 1000);
+  $("nop").disabled = true; $("nop").textContent = "Đang gửi…";
+  const payload = { maDe: ban.ma, hoTen: $("ten").value.trim(), lop: $("lop").value.trim(), giay, tl: dsCau.map(c => ({ id: c.id, chon: chon[c.id] || "" })) };
+  try {
+    const r = await fetch(API_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) });
+    const out = await r.json();
+    if (!out.ok) throw new Error(out.loi || "Máy chủ báo lỗi");
+    ketQua(out);
+  } catch (e) {
+    msg("Chưa gửi được bài (" + e.message + "). Bài làm của bạn vẫn còn, hãy bấm Nộp bài lại.");
+    $("nop").disabled = false; $("nop").textContent = "Nộp bài lại";
+    chayGio();
+  }
+}
+
+function ketQua(out) {
+  const mp = {}; (out.chiTiet || []).forEach(x => mp[x.id] = x);
+  $("kq").innerHTML = `<div class="so">${out.dung}<small>/${out.tong}</small></div><div><b>câu đúng, ${String(out.diem).replace(".", ",")} điểm</b><br><span style="color:var(--mute)">Bài làm đã được gửi cho giáo viên (lần làm thứ ${out.lan}).</span></div>`;
+  $("rv").innerHTML = dsCau.map((c, i) => {
+    const r = mp[c.id] || { dung: false }, ch = chon[c.id] || "";
+    const dungSet = r.dung ? [ch] : (r.dapAn ? r.dapAn.split("") : []);
+    const ops = c.opts.map((o, j) => {
+      const cls = dungSet.includes(o.goc) ? "dung" : (ch === o.goc ? "sai" : "");
+      return `<div class="op ${cls}"><span class="L">${"ABCD"[j]}.</span><span class="t">${o.t}</span></div>`;
+    }).join("");
+    const nhan = r.dung ? "Đúng" : (ch ? "Sai" : "Chưa trả lời");
+    return `<article class="card cau ${r.dung ? "d" : "s"}"><h3>Câu ${i + 1} · ${nhan}</h3><div class="q">${c.q}</div>${ops}</article>`;
+  }).join("");
+  $("toast").hidden = true; clearTimeout(msg.h);
+  hien("s3"); math($("rv")); window.scrollTo(0, 0);
+}
+
+$("nop").onclick = nop;
+$("lai").onclick = batDau;
+window.addEventListener("load", init);
+</script>
+</body>
+</html>

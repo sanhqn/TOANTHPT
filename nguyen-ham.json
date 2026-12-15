@@ -1,0 +1,258 @@
+{
+ "ma": "nguyen-ham",
+ "tieuDe": "Ôn tập nguyên hàm",
+ "soCau": 10,
+ "tronDapAn": true,
+ "cauHoi": [
+  {
+   "id": "NH01",
+   "q": "Cho \\(f(x)\\) và \\(g(x)\\) là hai hàm số liên tục trên \\(K\\) và \\(k\\) là hằng số. Trên \\(K\\), mệnh đề nào sau đây <b>sai</b>?",
+   "a": [
+    "\\(\\displaystyle\\int [f(x)+g(x)]\\,dx=\\int f(x)\\,dx+\\int g(x)\\,dx\\)",
+    "\\(\\displaystyle\\int [f(x)-g(x)]\\,dx=\\int f(x)\\,dx-\\int g(x)\\,dx\\)",
+    "\\(\\displaystyle\\int kf(x)\\,dx=k\\int f(x)\\,dx\\)",
+    "\\(\\displaystyle\\int [f(x)\\cdot g(x)]\\,dx=\\int f(x)\\,dx\\cdot\\int g(x)\\,dx\\)"
+   ]
+  },
+  {
+   "id": "NH02",
+   "q": "Cho hàm số \\(F(x)\\) là một nguyên hàm của hàm số \\(f(x)\\) trên \\(K\\). Mệnh đề nào sau đây <b>sai</b>?",
+   "a": [
+    "\\(\\displaystyle\\int f(x)\\,dx=F(x)+C\\)",
+    "\\(\\left(\\displaystyle\\int f(x)\\,dx\\right)'=f(x)\\)",
+    "\\(\\left(\\displaystyle\\int f(x)\\,dx\\right)'=f'(x)\\)",
+    "\\(\\left(\\displaystyle\\int f(x)\\,dx\\right)'=F'(x)\\)"
+   ]
+  },
+  {
+   "id": "NH03",
+   "q": "Họ nguyên hàm của hàm số \\(f(x)=3x^2+1\\) là",
+   "a": [
+    "\\(x^3+C\\)",
+    "\\(\\dfrac{x^3}{3}+x+C\\)",
+    "\\(6x+C\\)",
+    "\\(x^3+x+C\\)"
+   ]
+  },
+  {
+   "id": "NH04",
+   "q": "Nguyên hàm của hàm số \\(f(x)=\\dfrac13x^3-2x^2+x-2024\\) là",
+   "a": [
+    "\\(\\dfrac1{12}x^4-\\dfrac23x^3+\\dfrac{x^2}{2}+C\\)",
+    "\\(\\dfrac19x^4-\\dfrac23x^3+\\dfrac{x^2}{2}-2024x+C\\)",
+    "\\(\\dfrac1{12}x^4-\\dfrac23x^3+\\dfrac{x^2}{2}-2024x+C\\)",
+    "\\(\\dfrac19x^4+\\dfrac23x^3-\\dfrac{x^2}{2}-2024x+C\\)"
+   ]
+  },
+  {
+   "id": "NH05",
+   "q": "Tìm nguyên hàm \\(F(x)\\) của hàm số \\(f(x)=(x+1)(x+2)(x+3)\\)?",
+   "a": [
+    "\\(F(x)=\\dfrac{x^4}{4}-6x^3+\\dfrac{11}{2}x^2-6x+C\\)",
+    "\\(F(x)=x^4+6x^3+11x^2+6x+C\\)",
+    "\\(F(x)=\\dfrac{x^4}{4}+2x^3+\\dfrac{11}{2}x^2+6x+C\\)",
+    "\\(F(x)=x^3+6x^2+11x^2+6x+C\\)"
+   ]
+  },
+  {
+   "id": "NH06",
+   "q": "Tìm nguyên hàm của hàm số \\(f(x)=(5x+3)^5\\).",
+   "a": [
+    "\\((5x+3)^6+C\\)",
+    "\\((5x+3)^4+C\\)",
+    "\\(\\dfrac{(5x+3)^6}{30}+C\\)",
+    "\\(\\dfrac{(5x+3)^4}{30}+C\\)"
+   ]
+  },
+  {
+   "id": "NH07",
+   "q": "Tìm nguyên hàm của hàm số \\(f(x)=x^2+\\dfrac{2}{x^2}\\).",
+   "a": [
+    "\\(\\displaystyle\\int f(x)\\,dx=\\dfrac{x^3}{3}+\\dfrac1x+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=\\dfrac{x^3}{3}-\\dfrac2x+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=\\dfrac{x^3}{3}-\\dfrac1x+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=\\dfrac{x^3}{3}+\\dfrac2x+C\\)"
+   ]
+  },
+  {
+   "id": "NH08",
+   "q": "Trên khoảng \\((0;+\\infty)\\), cho hàm số \\(f(x)=x^{\\frac32}\\). Mệnh đề nào sau đây đúng?",
+   "a": [
+    "\\(\\displaystyle\\int f(x)\\,dx=\\dfrac32x^{\\frac12}+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=\\int\\sqrt{x^3}\\,dx\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=\\dfrac25x^{\\frac52}+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=\\dfrac23x^{\\frac12}+C\\)"
+   ]
+  },
+  {
+   "id": "NH09",
+   "q": "Cho hàm số \\(f(x)=1+\\sin x\\). Khẳng định nào dưới đây đúng?",
+   "a": [
+    "\\(\\displaystyle\\int f(x)\\,dx=x-\\cos x+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=x+\\sin x+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=x+\\cos x+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=\\cos x+C\\)"
+   ]
+  },
+  {
+   "id": "NH10",
+   "q": "Họ nguyên hàm của hàm số \\(f(x)=\\cos x+6x\\) là",
+   "a": [
+    "\\(\\sin x+3x^2+C\\)",
+    "\\(-\\sin x+3x^2+C\\)",
+    "\\(\\sin x+6x^2+C\\)",
+    "\\(-\\sin x+C\\)"
+   ]
+  },
+  {
+   "id": "NH11",
+   "q": "Họ nguyên hàm của hàm số \\(f(x)=\\dfrac1x+\\sin x\\) là",
+   "a": [
+    "\\(\\ln x-\\cos x+C\\)",
+    "\\(-\\dfrac1{x^2}-\\cos x+C\\)",
+    "\\(\\ln|x|+\\cos x+C\\)",
+    "\\(\\ln|x|-\\cos x+C\\)"
+   ]
+  },
+  {
+   "id": "NH12",
+   "q": "Họ nguyên hàm của hàm số \\(f(x)=e^{3x}\\) là hàm số nào sau đây?",
+   "a": [
+    "\\(3e^x+C\\)",
+    "\\(\\dfrac13e^{3x}+C\\)",
+    "\\(\\dfrac13e^x+C\\)",
+    "\\(3e^{3x}+C\\)"
+   ]
+  },
+  {
+   "id": "NH13",
+   "q": "Cho hàm số \\(f(x)=e^x+2x\\). Khẳng định nào dưới đây đúng?",
+   "a": [
+    "\\(\\displaystyle\\int f(x)\\,dx=e^x+x^2+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=e^x+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=e^x-x^2+C\\)",
+    "\\(\\displaystyle\\int f(x)\\,dx=e^x+2x^2+C\\)"
+   ]
+  },
+  {
+   "id": "NH14",
+   "q": "Khẳng định nào dưới đây đúng?",
+   "a": [
+    "\\(\\displaystyle\\int e^x\\,dx=xe^x+C\\)",
+    "\\(\\displaystyle\\int e^x\\,dx=e^{x+1}+C\\)",
+    "\\(\\displaystyle\\int e^x\\,dx=-e^{x+1}+C\\)",
+    "\\(\\displaystyle\\int e^x\\,dx=e^x+C\\)"
+   ]
+  },
+  {
+   "id": "NH15",
+   "q": "Họ nguyên hàm của hàm số \\(y=e^x\\left(2+\\dfrac{e^{-x}}{\\cos^2x}\\right)\\) là",
+   "a": [
+    "\\(2e^x+\\tan x+C\\)",
+    "\\(2e^x-\\tan x+C\\)",
+    "\\(2e^x-\\dfrac1{\\cos x}+C\\)",
+    "\\(2e^x+\\dfrac1{\\cos x}+C\\)"
+   ]
+  },
+  {
+   "id": "NH16",
+   "q": "Tìm nguyên hàm của hàm số \\(f(x)=2^x+2x\\).",
+   "a": [
+    "\\(\\displaystyle\\int (2^x+2x)\\,dx=\\dfrac{2^x}{\\ln 2}+x^2+C\\)",
+    "\\(\\displaystyle\\int (2^x+2x)\\,dx=2^x\\cdot\\ln 2+x^2+C\\)",
+    "\\(\\displaystyle\\int (2^x+2x)\\,dx=\\dfrac{2^x}{\\ln 2}+x+C\\)",
+    "\\(\\displaystyle\\int (2^x+2x)\\,dx=2^x\\cdot\\ln 2+x+C\\)"
+   ]
+  },
+  {
+   "id": "NH17",
+   "q": "Cho hàm số \\(f(x)=x-\\dfrac1{\\sqrt x}\\). Trong các hàm số dưới đây, hàm số nào là một nguyên hàm của \\(f(x)\\) trên \\((0;+\\infty)\\)?",
+   "a": [
+    "\\(F_1(x)=\\dfrac{x^2}{2}+\\sqrt x\\)",
+    "\\(F_2(x)=\\dfrac{x^2}{2}-\\sqrt x\\)",
+    "\\(F_3(x)=\\dfrac{x^2}{2}+2\\sqrt x\\)",
+    "\\(F_4(x)=\\dfrac{x^2}{2}-2\\sqrt x\\)"
+   ]
+  },
+  {
+   "id": "NH18",
+   "q": "Cho hàm số \\(f(x)=3x^2+2x\\). Trong các hàm số dưới đây, hàm số nào là một nguyên hàm của \\(f(x)\\) trên \\(\\mathbb R\\)?",
+   "a": [
+    "\\(F_1(x)=x^3+x^2-4\\)",
+    "\\(F_2(x)=\\dfrac{x^3}{3}+\\dfrac{x^2}{2}\\)",
+    "\\(F_3(x)=x^3-x^2+1\\)",
+    "\\(F_4(x)=3x^3+x^2\\)"
+   ]
+  },
+  {
+   "id": "NH19",
+   "q": "Họ tất cả các nguyên hàm của hàm số \\(f(x)=5x^4-8x^3-6x\\) là",
+   "a": [
+    "\\(F(x)=x^5-2x^4-3x^2+C\\)",
+    "\\(F(x)=x^5-x^4-x^2+C\\)",
+    "\\(F(x)=x^5-4x^4-2x^2+C\\)",
+    "\\(F(x)=x^5+2x^4-3x^2+C\\)"
+   ]
+  },
+  {
+   "id": "NH20",
+   "q": "Nguyên hàm \\(F(x)\\) của hàm số \\(f(x)=\\dfrac13x^3-2x^2+x-2024\\) thỏa mãn \\(F(1)=-2024\\) là",
+   "a": [
+    "\\(\\dfrac1{12}x^4-\\dfrac23x^3+\\dfrac12x^2-2024x+\\dfrac5{12}\\)",
+    "\\(\\dfrac1{12}x^4-\\dfrac23x^3+\\dfrac12x^2-2024x-\\dfrac1{12}\\)",
+    "\\(\\dfrac1{12}x^4-\\dfrac23x^3+\\dfrac12x^2-2024x+\\dfrac1{12}\\)",
+    "\\(\\dfrac1{12}x^4-\\dfrac23x^3+\\dfrac12x^2-2024x-\\dfrac5{12}\\)"
+   ]
+  },
+  {
+   "id": "NH21",
+   "q": "Nguyên hàm \\(F(x)\\) của hàm số \\(f(x)=(2x-3)^2\\) thỏa mãn \\(F(-1)=-17\\) là",
+   "a": [
+    "\\(\\dfrac{(2x-3)^3}{3}+\\dfrac43\\)",
+    "\\(\\dfrac43x^3-6x^2+9x-\\dfrac23\\)",
+    "\\(\\dfrac43x^3-6x^2+9x+\\dfrac83\\)",
+    "\\(\\dfrac43x^3-6x^2+9x+\\dfrac23\\)"
+   ]
+  },
+  {
+   "id": "NH22",
+   "q": "Biết một nguyên hàm của hàm số \\(f(x)=\\dfrac1{2x-1}\\) là hàm số \\(F(x)\\) thỏa mãn \\(F(1)=5\\). Khi đó \\(F(x)\\) là hàm số nào sau đây?",
+   "a": [
+    "\\(F(x)=2\\ln|2x-1|+5\\)",
+    "\\(F(x)=\\dfrac12\\ln|2x-1|+5\\)",
+    "\\(F(x)=\\ln(2x-1)+5\\)",
+    "\\(F(x)=\\ln|2x-1|+5\\)"
+   ]
+  },
+  {
+   "id": "NH23",
+   "q": "Tìm nguyên hàm của hàm số \\(\\displaystyle\\int\\left(x^2+\\dfrac3x-2\\sqrt x\\right)\\mathrm dx\\).",
+   "a": [
+    "\\(\\dfrac{x^3}{3}+3\\ln|x|+\\dfrac43\\sqrt{x^3}+C\\)",
+    "\\(\\dfrac{x^3}{3}+3\\ln|x|-\\dfrac43\\sqrt{x^3}+C\\)",
+    "\\(\\dfrac{x^3}{3}+3\\ln x-\\dfrac43\\sqrt{x^3}\\)",
+    "\\(\\dfrac{x^3}{3}-3\\ln|x|-\\dfrac43\\sqrt{x^3}+C\\)"
+   ]
+  },
+  {
+   "id": "NH24",
+   "q": "Cho hàm số \\(y=F(x)\\) là một nguyên hàm của hàm số \\(y=x^2\\). Tính \\(F'(25)\\).",
+   "a": [
+    "25",
+    "125",
+    "5",
+    "625"
+   ]
+  },
+  {
+   "id": "NH25",
+   "q": "Biết \\(F(x)=x^3+\\dfrac1x+1\\) là một nguyên hàm của hàm số \\(f(x)\\) trên miền \\((0;+\\infty)\\). Khẳng định nào sau đây là đúng?",
+   "a": [
+    "\\(f(x)=\\dfrac14x^4+\\ln x\\)",
+    "\\(f(x)=3x^2-\\dfrac1{x^2}\\)",
+    "\\(f(x)=3x^2+\\dfrac1{x^2}\\)",
+    "\\(f(x)=\\dfrac14x^4+\\ln x+x+C\\)"
+   ]
+  }
+ ]
+}
