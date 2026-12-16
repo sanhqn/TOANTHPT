@@ -41,7 +41,7 @@ h2::before{content:"";width:13px;height:13px;border-radius:3px;background:var(--
 h2:nth-of-type(2)::before{background:var(--kt)}
 h2::after{content:"";flex:1;border-top:2px dashed var(--line)}
 details{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--vivid);border-radius:12px;margin-bottom:10px;box-shadow:0 2px 0 color-mix(in srgb,var(--vivid) 22%,transparent);overflow:hidden}
-details.kt{border-left-color:var(--kt);box-shadow:0 2px 0 color-mix(in srgb,var(--kt) 22%,transparent)}
+details.kt{border-left-color:var(--kt);details.tn{border-left-color:#d6452d};box-shadow:0 2px 0 color-mix(in srgb,var(--kt) 22%,transparent)}
 summary{cursor:pointer;padding:12px 14px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:10px;list-style:none}
 summary:hover{background:color-mix(in srgb,var(--vivid) 8%,var(--card))}
 summary::-webkit-details-marker{display:none}
@@ -151,14 +151,23 @@ const DATA = {
       ["Cuối kỳ 2", seq("pdf/12/ck2-de", 4)]
     ]
   }
+},
+   TN: {
+    de: [
+      ["Đề minh họa", seq("pdf/tn/mh-de", 3)],
+      ["Đề chính thức", seq("pdf/tn/ct-de", 2)],
+      ["Đề thi thử các trường", seq("pdf/tn/tt-de", 10)]
+    ]
+  }
 };
 /* ================================================================== */
 
 const $ = id => document.getElementById(id);
-let grade = [10,11,12].includes(+location.hash.slice(1)) ? +location.hash.slice(1) : 12;
+const TABS = [["10","Khối 10"],["11","Khối 11"],["12","Khối 12"],["TN","Thi tốt nghiệp"]];
+let grade = TABS.some(t => t[0] === location.hash.slice(1)) ? location.hash.slice(1) : "12";
 
-$("tabs").innerHTML = [10,11,12].map(k => `<button class="tab" role="tab" data-k="${k}">Khối ${k}</button>`).join("");
-$("tabs").onclick = e => { const b = e.target.closest(".tab"); if(!b) return; grade = +b.dataset.k; location.hash = grade; render(); };
+$("tabs").innerHTML = TABS.map(([k, t]) => `<button class="tab" role="tab" data-k="${k}">${t}</button>`).join("");
+$("tabs").onclick = e => { const b = e.target.closest(".tab"); if(!b) return; grade = b.dataset.k; location.hash = grade; render(); };
 $("q").oninput = render;
 
 function items(arr, kind){
@@ -181,12 +190,12 @@ function block(rows, cls, q){
 }
 
 function render(){
-  document.body.dataset.g = grade;
-  document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", +b.dataset.k === grade));
+ function render(){
+  document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.k === grade));
   const q = $("q").value.trim().toLowerCase(), d = DATA[grade];
-  const a = block(d.chuong, "bt", q), b = block(d.kt, "kt", q);
-  $("out").innerHTML = (a || b)
-    ? (a ? `<h2>Bài tập theo chương</h2>${a}` : "") + (b ? `<h2>Bài kiểm tra</h2>${b}` : "")
+  const a = block(d.chuong || [], "bt", q), b = block(d.kt || [], "kt", q), c = block(d.de || [], "tn", q);
+  $("out").innerHTML = (a || b || c)
+    ? (a ? `<h2>Bài tập theo chương</h2>${a}` : "") + (b ? `<h2>Bài kiểm tra</h2>${b}` : "") + (c ? `<h2>Đề thi tốt nghiệp THPT</h2>${c}` : "")
     : `<div class="empty">Không tìm thấy đề nào khớp “${q}”.</div>`;
 }
 render();
