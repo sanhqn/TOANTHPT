@@ -189,7 +189,6 @@ function block(rows, cls, q){
 }
 
 function render(){
- function render(){
   document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.k === grade));
   const q = $("q").value.trim().toLowerCase(), d = DATA[grade];
   const a = block(d.chuong || [], "bt", q), b = block(d.kt || [], "kt", q), c = block(d.de || [], "tn", q);
