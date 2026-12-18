@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đề 01 - Ôn Tập Cuối Học Kỳ I - Toán 10</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [["$", "$"], ["\\(", "\\)"]] },
+      svg: { fontCache: "global" }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <style>
+    body { font-family: "Segoe UI", Roboto, Arial, sans-serif; background-color: #f1f5f9; }
+    .card { background: #ffffff; border-radius: 12px; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06); }
+  </style>
+</head>
+<body class="p-3 sm:p-6 text-slate-800">
+  <div class="max-w-4xl mx-auto space-y-6">
+
+    <!-- Header & Thông tin học sinh -->
+    <div class="card p-6 border-t-4 border-blue-600">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <a href="index.html" class="text-xs sm:text-sm font-semibold text-blue-700 hover:underline">← Về cổng khảo thí</a>
+        <span class="text-xs font-mono bg-slate-100 text-slate-700 px-2.5 py-1 rounded">Mã đề: L10-CK1-001</span>
+      </div>
+      <div class="text-center">
+        <p class="text-xs sm:text-sm font-semibold uppercase tracking-wide text-slate-500">
+          ĐỀ 01 • ĐỀ ÔN TẬP CUỐI HỌC KỲ I — NĂM HỌC 2026–2027
+        </p>
+        <h1 class="text-xl sm:text-2xl font-bold text-blue-900 mt-1">
+          BÀI KIỂM TRA TRỰC TUYẾN — MÔN TOÁN LỚP 10
+        </h1>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
+        <div>
+          <label class="block text-sm font-semibold text-slate-700 mb-1">
+            Họ và tên học sinh <span class="text-red-500">*</span>
+          </label>
+          <input id="hoTen" type="text" placeholder="Nhập họ và tên..."
+            class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:border-blue-500" />
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-slate-700 mb-1">
+            Lớp <span class="text-red-500">*</span>
+          </label>
+          <input id="lop" type="text" placeholder="Ví dụ: 10A1"
+            class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:border-blue-500" />
+        </div>
+      </div>
+    </div>
+
+    <!-- PHẦN I -->
+    <div class="card p-6">
+      <h2 class="text-lg font-bold text-blue-800 border-b border-slate-200 pb-2 mb-4">
+        PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (12 câu – 3,0 điểm)
+      </h2>
+      <div id="phan1-container" class="space-y-4"></div>
+    </div>
+
+    <!-- PHẦN II -->
+    <div class="card p-6">
+      <h2 class="text-lg font-bold text-indigo-800 border-b border-slate-200 pb-2 mb-4">
+        PHẦN II. Câu trắc nghiệm đúng sai (03 câu – 3,0 điểm)
+      </h2>
+      <div id="phan2-container" class="space-y-6"></div>
+    </div>
+
+    <!-- PHẦN III -->
+    <div class="card p-6">
+      <h2 class="text-lg font-bold text-emerald-800 border-b border-slate-200 pb-2 mb-4">
+        PHẦN III. Trả lời ngắn (03 câu – 1,5 điểm)
+      </h2>
+      <div id="phan3-container" class="space-y-4"></div>
+    </div>
+
+    <!-- PHẦN IV: TỰ LUẬN THAM KHẢO -->
+    <div class="card p-6">
+      <h2 class="text-lg font-bold text-slate-800 border-b border-slate-200 pb-2 mb-4">
+        PHẦN IV. Tự luận (04 câu – 2,5 điểm)
+      </h2>
+      <div class="space-y-4 text-sm">
+        <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200 space-y-2">
+          <p class="font-semibold">Câu 1. (0,5 điểm) Trong dịp Lễ hội văn hóa dân gian của trường THPT Phan Châu Trinh, học sinh khối 10 được tham gia chơi trò kéo co và nhảy sạp. Trong 36 học sinh của lớp 10A có 20 học sinh tham gia chơi kéo co, 14 học sinh vừa tham gia chơi kéo co vừa tham gia chơi nhảy sạp và 5 học sinh không tham gia chơi cả hai môn. Hỏi có bao nhiêu học sinh của lớp 10A tham gia chơi nhảy sạp?</p>
+          <details class="text-emerald-800 bg-emerald-50 p-2 rounded">
+            <summary class="cursor-pointer font-semibold">Xem đáp án tham khảo</summary>
+            <p class="mt-1"><strong>25 học sinh</strong>.</p>
+          </details>
+        </div>
+
+        <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200 space-y-2">
+          <p class="font-semibold">Câu 2. (0,5 điểm) Hai học sinh cùng đẩy một vật nặng. Học sinh thứ nhất đẩy vật đó với lực $\vec{AB}=\vec{f}_1$ có độ lớn là $2\sqrt{2}\text{ N}$ hợp với phương ngang một góc $45^\circ$. Học sinh thứ hai đẩy vật với lực $\vec{AC}=\vec{f}_2$ có độ lớn là $2\text{ N}$ theo phương ngang. Tìm độ lớn của lực tổng hợp $\vec{F}$ tác dụng lên vật (làm tròn đến hàng phần trăm).</p>
+          <div class="bg-white p-2 rounded border border-slate-200 inline-block">
+            <svg width="240" height="120" viewBox="0 0 240 120">
+              <line x1="30" y1="95" x2="210" y2="95" stroke="#2563eb" stroke-width="2.5" />
+              <polygon points="210,95 200,90 200,100" fill="#2563eb" />
+              <line x1="30" y1="95" x2="155" y2="20" stroke="#2563eb" stroke-width="2.5" />
+              <polygon points="155,20 144,23 149,31" fill="#2563eb" />
+              <path d="M 65 95 A 35 35 0 0 0 55 74" fill="none" stroke="#334155" stroke-width="1.5" />
+              <text x="68" y="86" font-size="12" fill="#0f172a">45°</text>
+              <text x="18" y="108" font-size="13" font-weight="bold" fill="#0f172a">A</text>
+              <text x="214" y="99" font-size="13" font-weight="bold" fill="#0f172a">C</text>
+              <text x="160" y="18" font-size="13" font-weight="bold" fill="#0f172a">B</text>
+              <text x="105" y="112" font-size="12" fill="#2563eb">2N ($\vec{f}_2$)</text>
+              <text x="62" y="45" font-size="12" fill="#2563eb">$2\sqrt{2}\text{N}$ ($\vec{f}_1$)</text>
+            </svg>
+          </div>
+          <details class="text-emerald-800 bg-emerald-50 p-2 rounded">
+            <summary class="cursor-pointer font-semibold">Xem đáp án tham khảo</summary>
+            <p class="mt-1"><strong>4,47 N</strong>.</p>
+          </details>
+        </div>
+
+        <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200 space-y-2">
+          <p class="font-semibold">Câu 3. (1,0 điểm) Cho tam giác $ABC$. a) Gọi $G$ là trọng tâm của tam giác $ABC$. Biểu thị vectơ $\vec{AG}$ theo hai vectơ $\vec{AB}, \vec{AC}$. b) Trong mặt phẳng tọa độ $Oxy$, giả sử tam giác $ABC$ có $A(2;0)$, $B(1;1)$, $C(-2;3)$. Tìm tọa độ của hai vectơ $\vec{AC}, \vec{BC}$ và tọa độ của điểm $H$ là trực tâm của tam giác $ABC$.</p>
+          <details class="text-emerald-800 bg-emerald-50 p-2 rounded">
+            <summary class="cursor-pointer font-semibold">Xem đáp án tham khảo</summary>
+            <p class="mt-1">a) $\vec{AG} = \frac{1}{3}(\vec{AB} + \vec{AC})$.<br/>b) $\vec{AC} = (-4;3)$; $\vec{BC} = (-3;2)$; $H(16;21)$.</p>
+          </details>
+        </div>
+
+        <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200 space-y-2">
+          <p class="font-semibold">Câu 4. (0,5 điểm) Ông Bình có mảnh đất hình thang $ABCD$ vuông tại $A$ và $D$ với $AB = 70\text{ m}$, $AD = 25\text{ m}$, $DC = 55\text{ m}$. Hàng rào $CE$ chia đất thành hai phần (chứa $D$ và chứa $B$), $E \in AB$ và $AE = 5\text{ m}$. Trên hàng rào $EC$ (nằm giữa $E, C$) lắp cột đèn chiếu sáng cho chuồng vịt ở $D$. Hỏi cột đèn phải cách cạnh $AB$ một khoảng bao nhiêu để chuồng vịt nhận được lượng ánh sáng nhiều nhất?</p>
+          <div class="bg-white p-2 rounded border border-slate-200 inline-block">
+            <svg width="250" height="125" viewBox="0 0 250 125">
+              <polygon points="30,25 165,25 225,100 30,100" fill="#f8fafc" stroke="#1e40af" stroke-width="2" />
+              <line x1="165" y1="25" x2="45" y2="100" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,2" />
+              <text x="18" y="24" font-size="13" font-weight="bold">D</text>
+              <text x="166" y="20" font-size="13" font-weight="bold">C</text>
+              <text x="20" y="114" font-size="13" font-weight="bold">A</text>
+              <text x="43" y="114" font-size="12" fill="#dc2626">E</text>
+              <text x="224" y="114" font-size="13" font-weight="bold">B</text>
+              <text x="85" y="18" font-size="11" fill="#334155">DC = 55m</text>
+              <text x="115" y="114" font-size="11" fill="#334155">AB = 70m</text>
+            </svg>
+          </div>
+          <details class="text-emerald-800 bg-emerald-50 p-2 rounded">
+            <summary class="cursor-pointer font-semibold">Xem đáp án tham khảo</summary>
+            <p class="mt-1"><strong>3 m</strong>.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nút nộp bài -->
+    <div class="text-center pb-4">
+      <button id="btnNop" type="button" onclick="nopBai()"
+        class="bg-blue-600 hover:bg-blue-700 disabled:bg-slate-400 text-white font-bold px-8 py-3 rounded-xl shadow transition">
+        NỘP BÀI & GỬI KẾT QUẢ VỀ GOOGLE SHEET
+      </button>
+    </div>
+
+    <!-- Hộp kết quả -->
+    <div id="ketQuaBox" class="hidden card p-6 border-2 border-emerald-600 bg-emerald-50 mb-8"></div>
+  </div>
+
+  <script>
+    // Dán link Web App Google Apps Script vào đây:
+    const SHEET_WEBAPP_URL = "https://script.google.com/macros/s/AKfycby1qsfBZawXETEhLKPtyPXCBu9J5JgQpV0lFryxVnvzOOyrz5cYr-2JU1gNjXIuFpaKOw/exec";
+    const MA_DE = "L10-CK1-001";
+
+    const vennSvg = `
+      <div class="my-2 bg-white p-2 rounded border border-slate-200 inline-block">
+        <svg width="210" height="115" viewBox="0 0 210 115">
+          <rect x="5" y="5" width="200" height="105" rx="6" fill="#fff" stroke="#94a3b8" />
+          <circle cx="88" cy="58" r="34" fill="#bfdbfe" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="2" />
+          <circle cx="122" cy="58" r="34" fill="#fde68a" fill-opacity="0.65" stroke="#b45309" stroke-width="2" />
+          <path d="M 105 28.5 A 34 34 0 0 1 105 87.5 A 34 34 0 0 0 105 28.5 Z" fill="#2563eb" />
+          <text x="62" y="34" font-size="13" font-weight="bold" fill="#1e3a8a">A</text>
+          <text x="142" y="34" font-size="13" font-weight="bold" fill="#92400e">B</text>
+        </svg>
+      </div>
+    `;
+
+    const hcnCau2Svg = `
+      <div class="my-2 bg-white p-2 rounded border border-slate-200 inline-block">
+        <svg width="230" height="125" viewBox="0 0 230 125">
+          <rect x="30" y="25" width="165" height="75" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+          <line x1="30" y1="25" x2="195" y2="100" stroke="#2563eb" stroke-width="1.5" />
+          <line x1="30" y1="100" x2="85" y2="25" stroke="#dc2626" stroke-width="1.5" />
+          <line x1="140" y1="25" x2="140" y2="100" stroke="#64748b" stroke-dasharray="3,2" />
+          <text x="16" y="114" font-size="13" font-weight="bold">A</text>
+          <text x="82" y="114" font-size="13" font-weight="bold">M</text>
+          <text x="196" y="114" font-size="13" font-weight="bold">B</text>
+          <text x="16" y="22" font-size="13" font-weight="bold">D</text>
+          <text x="137" y="20" font-size="12" fill="#475569">E</text>
+          <text x="196" y="22" font-size="13" font-weight="bold">C</text>
+        </svg>
+      </div>
+    `;
+
+    const tamGiacCau3Svg = `
+      <div class="my-2 bg-white p-2 rounded border border-slate-200 inline-block">
+        <svg width="230" height="120" viewBox="0 0 230 120">
+          <polygon points="45,95 195,95 110,25" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+          <line x1="77.5" y1="60" x2="131.25" y2="42.5" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3,2" />
+          <text x="32" y="108" font-size="13" font-weight="bold">A</text>
+          <text x="198" y="108" font-size="13" font-weight="bold">B</text>
+          <text x="106" y="18" font-size="13" font-weight="bold">C</text>
+          <text x="64" y="62" font-size="12" fill="#2563eb">I</text>
+          <text x="135" y="42" font-size="12" fill="#2563eb">J</text>
+        </svg>
+      </div>
+    `;
+
+    const phan1Data = [
+      {
+        key: "Câu 1",
+        q: "Câu 1. Cho ba điểm phân biệt $A, B, C$ thẳng hàng với điểm $B$ nằm giữa hai điểm $A$ và $C$. Cặp vectơ nào sau đây cùng hướng?",
+        opts: ["A. $\\vec{BA}$ và $\\vec{BC}$.", "B. $\\vec{AC}$ và $\\vec{CB}$.", "C. $\\vec{AB}$ và $\\vec{BC}$.", "D. $\\vec{AB}$ và $\\vec{CB}$."],
+        ans: 2
+      },
+      {
+        key: "Câu 2",
+        q: "Câu 2. Cho tam giác $ABC$ là tam giác đều có cạnh bằng $3a$. Bán kính của đường tròn ngoại tiếp tam giác $ABC$ là:",
+        opts: ["A. $R=\\frac{a\\sqrt{3}}{2}$.", "B. $R=\\frac{3a\\sqrt{3}}{2}$.", "C. $R=3a\\sqrt{3}$.", "D. $R=a\\sqrt{3}$."],
+        ans: 3
+      },
+      {
+        key: "Câu 3",
+        q: "Câu 3. Tam giác $ABC$ có $\\widehat{A}=60^{\\circ}$ thì câu nào sau đây đúng?",
+        opts: ["A. $a^2=b^2+c^2-bc$.", "B. $a^2=b^2+c^2+bc$.", "C. $a^2=b^2+c^2-2bc$.", "D. $a^2=b^2+c^2+2bc$."],
+        ans: 0
+      },
+      {
+        key: "Câu 4",
+        q: "Câu 4. Cho tam giác $ABC$ có $a=4$, $b=6$, $c=8$. Khi đó diện tích của tam giác là:",
+        opts: ["A. $\\frac{2}{3}\\sqrt{15}$.", "B. $9\\sqrt{15}$.", "C. $3\\sqrt{15}$.", "D. $105$."],
+        ans: 2
+      },
+      {
+        key: "Câu 5",
+        q: "Câu 5. Cho hình chữ nhật $ABCD$, $I$ và $K$ lần lượt là trung điểm của $BC, CD$. Hệ thức nào sau đây đúng?",
+        opts: ["A. $\\vec{AI}+\\vec{AK}=\\frac{3}{2}\\vec{AC}$.", "B. $\\vec{AI}+\\vec{AK}=\\vec{AB}+\\vec{AD}$.", "C. $\\vec{AI}+\\vec{AK}=2\\vec{AC}$.", "D. $\\vec{AI}+\\vec{AK}=\\vec{IK}$."],
+        ans: 0
+      },
+      {
+        key: "Câu 6",
+        q: "Câu 6. Nhận xét nào sau đây là sai?",
+        opts: [
+          "A. Khi các giá trị trong mẫu số liệu xuất hiện với tần số như nhau thì mẫu số liệu không có mốt.",
+          "B. Một mẫu số liệu có thể có nhiều mốt.",
+          "C. Mốt dùng để đo xu thế trung tâm của mẫu số liệu.",
+          "D. Mốt là duy nhất."
+        ],
+        ans: 3
+      },
+      {
+        key: "Câu 7",
+        q: "Câu 7. Cho mệnh đề $P: \"\\forall x \\in \\mathbb{R}: x^2 < x\"$. Mệnh đề phủ định của mệnh đề $P$ là:",
+        opts: [
+          "A. $\\overline{P}: \"\\forall x \\in \\mathbb{R}: x^2 \\ge x$\".",
+          "B. $\\overline{P}: \"\\exists x \\in \\mathbb{R}: x^2 \\ge x$\".",
+          "C. $\\overline{P}: \"\\exists x \\in \\mathbb{R}: x^2 > x$\".",
+          "D. $\\overline{P}: \"\\forall x \\in \\mathbb{R}: x^2 > x$\"."
+        ],
+        ans: 1
+      },
+      {
+        key: "Câu 8",
+        q: "Câu 8. Cho tập hợp $X = \\{x \\in \\mathbb{R} \\mid 5 + x \\le 0\\}$. Hãy chọn khẳng định đúng:",
+        opts: ["A. $X = (-\\infty; -5)$.", "B. $X = [5; +\\infty)$.", "C. $X = [-5; +\\infty)$.", "D. $X = (-\\infty; -5]$."],
+        ans: 3
+      },
+      {
+        key: "Câu 9",
+        q: "Câu 9. Trong các câu sau đây, có bao nhiêu câu là mệnh đề?<br/>a) Bạn đã học bài chưa?<br/>b) $\\sqrt{2}$ là một số hữu tỉ.<br/>c) Đà Nẵng có danh thắng Ngũ Hành Sơn.<br/>d) Số $1$ là một số chính phương.<br/>e) $2x+3=0$.",
+        opts: ["A. $4$.", "B. $3$.", "C. $2$.", "D. $5$."],
+        ans: 1
+      },
+      {
+        key: "Câu 10",
+        q: "Câu 10. Một người đo chiều dài cây cầu Sông Hàn thì thu được kết quả: $487,673 \\pm 0,02\\ (\\text{m})$. Làm tròn số gần đúng trên, ta được:",
+        opts: ["A. $488\\ (\\text{m})$.", "B. $487,6\\ (\\text{m})$.", "C. $487,7\\ (\\text{m})$.", "D. $487,67\\ (\\text{m})$."],
+        ans: 3
+      },
+      {
+        key: "Câu 11",
+        q: "Câu 11. Cho tam giác $ABC$ có $A, B, C$ là các góc nhọn. Khẳng định nào dưới đây là sai?",
+        opts: ["A. $\\sin A = \\sin(B+C)$.", "B. $\\tan(90^{\\circ}-A) = \\cot A$.", "C. $\\cos(A+B) - \\cos C = 0$.", "D. $\\cot A = -\\cot(B+C)$."],
+        ans: 2
+      },
+      {
+        key: "Câu 12",
+        q: "Câu 12. Cho $A, B$ là hai tập hợp được minh họa bằng biểu đồ Ven như hình vẽ bên. Phần gạch sọc trong hình là biểu diễn của tập hợp nào dưới đây?" + vennSvg,
+        opts: ["A. $C_B A$.", "B. $A \\cap B$.", "C. $C_A B$.", "D. $A \\cup B$."],
+        ans: 0
+      }
+    ];
+
+    const phan2Data = [
+      {
+        id: "p2_c1",
+        title: "Câu 1. Ngoài giờ học ở trường Đại học A, anh Hưng làm thêm việc phụ bán cafe được 20 nghìn đồng một giờ và phụ bán vé xem phim được 25 nghìn đồng một giờ. Anh Hưng không thể làm việc nhiều hơn 14 giờ mỗi tuần. Gọi $x$ và $y$ lần lượt là số giờ phụ bán cafe và phụ bán vé xem phim của anh Hưng trong 1 tuần.",
+        items: [
+          { code: "a", text: "a) Số tiền anh Hưng kiếm thêm được trong 1 tuần là $25x+20y$ (nghìn đồng).", ans: "S" },
+          { code: "b", text: "b) Số giờ làm thêm trong một tuần của anh Hưng thỏa mãn bất phương trình $x+y \\le 14$.", ans: "D" },
+          { code: "c", text: "c) Nếu trong 1 tuần, anh Hưng phụ bán cafe 6 giờ và phụ bán vé xem phim 7 giờ thì anh Hưng sẽ kiếm được nhiều hơn 290 nghìn đồng.", ans: "D" },
+          { code: "d", text: "d) Hệ bất phương trình $\\begin{cases}0 \\le x \\le 14 \\\\ 0 \\le y \\le 14 \\\\ x+y \\le 14 \\\\ 4x+5y \\ge 60\\end{cases}$ biểu thị số giờ để anh Hưng kiếm được ít nhất 300 nghìn đồng mỗi tuần.", ans: "D" }
+        ]
+      },
+      {
+        id: "p2_c2",
+        title: "Câu 2. Cho hình chữ nhật $ABCD$ có $AB=3$, $AD=2$, $M$ là điểm trên cạnh $AB$ sao cho $AM=1$. Gọi $I$ là giao điểm của $AC$ và $DM$, $E$ là điểm thuộc cạnh $DC$ sao cho $DE=\\frac{2}{3}DC$ (như hình vẽ bên)." + hcnCau2Svg,
+        items: [
+          { code: "a", text: "a) $AB = CD$.", ans: "S" },
+          { code: "b", text: "b) $\\vec{MC} + 4\\vec{IA} = \\vec{MA}$.", ans: "D" },
+          { code: "c", text: "c) $|\\vec{DA} + \\vec{DC}| = 2\\sqrt{13}$.", ans: "S" },
+          { code: "d", text: "d) Gắn hệ trục tọa độ $Oxy$ sao cho $D(0;0)$, $A$ trên tia $Oy$, $C$ trên tia $Ox$. Khi đó tọa độ điểm $K$ để tứ giác $ADMK$ là hình bình hành là $K(1;4)$ (hoặc kiểm tra theo đề).", ans: "D" }
+        ]
+      },
+      {
+        id: "p2_c3",
+        title: "Câu 3. Cho tam giác $ABC$ có $AB=2$, $AC=8$, $\\widehat{BAC}=135^{\\circ}$. Điểm $I$ là trung điểm của cạnh $AB$ và điểm $J$ thuộc cạnh $AC$ sao cho $AJ=\\frac{1}{4}AC$ (như hình vẽ bên)." + tamGiacCau3Svg,
+        items: [
+          { code: "a", text: "a) $\\vec{AB} \\cdot \\vec{AC} = -8\\sqrt{2}$.", ans: "D" },
+          { code: "b", text: "b) $(\\vec{AC}, \\vec{BA}) = 135^{\\circ}$.", ans: "S" },
+          { code: "c", text: "c) $\\vec{IJ} = \\frac{1}{2}\\vec{AB} - \\frac{1}{4}\\vec{AC}$.", ans: "S" },
+          { code: "d", text: "d) $\\vec{AC} \\cdot \\vec{JB} = -8\\sqrt{2} - 16$.", ans: "D" }
+        ]
+      }
+    ];
+
+    const phan3Data = [
+      {
+        id: "p3_1",
+        q: "Câu 1. (0,5 điểm) Cho góc $\\alpha$ biết $0^{\\circ} < \\alpha < 180^{\\circ}$ và $\\cot\\alpha = \\frac{1}{3}$. Tính giá trị biểu thức $A = \\frac{3\\sin\\alpha + 4\\cos\\alpha}{2\\sin\\alpha - 5\\cos\\alpha}$.",
+        ans: 13
+      },
+      {
+        id: "p3_2",
+        q: "Câu 2. (0,5 điểm) Cho bảng số liệu điểm kiểm tra môn Toán của 20 học sinh (Điểm 4: 1 HS; Điểm 5: 2 HS; Điểm 6: 2 HS; Điểm 7: 4 HS; Điểm 8: 6 HS; Điểm 9: 3 HS; Điểm 10: 2 HS). Tìm tứ phân vị thứ nhất của mẫu số liệu trên.",
+        ans: 6.5
+      },
+      {
+        id: "p3_3",
+        q: "Câu 3. (0,5 điểm) Cho tam giác $ABC$ đều có cạnh $AB=8$. Biết rằng $\\vec{u} = \\vec{AC} + 3\\vec{CB}$. Khi đó $|\\vec{u}|$ bằng bao nhiêu? (Kết quả làm tròn đến hàng phần chục).",
+        ans: 21.2
+      }
+    ];
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const p1Div = document.getElementById("phan1-container");
+      phan1Data.forEach((item, idx) => {
+        const opts = item.opts.map((opt, oIdx) => `
+          <label class="flex items-center gap-2 p-2 rounded-lg hover:bg-blue-50 cursor-pointer">
+            <input type="radio" name="p1_${idx}" value="${oIdx}" class="w-4 h-4 text-blue-600" />
+            <span>${opt}</span>
+          </label>
+        `).join("");
+        p1Div.insertAdjacentHTML("beforeend", `
+          <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="font-medium text-slate-800 mb-2">${item.q}</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${opts}</div>
+          </div>
+        `);
+      });
+
+      const p2Div = document.getElementById("phan2-container");
+      phan2Data.forEach(group => {
+        const rows = group.items.map(sub => `
+          <tr>
+            <td class="border border-slate-300 p-2.5">${sub.text}</td>
+            <td class="border border-slate-300 p-2 text-center"><input type="radio" name="${group.id}_${sub.code}" value="D" class="w-4 h-4" /></td>
+            <td class="border border-slate-300 p-2 text-center"><input type="radio" name="${group.id}_${sub.code}" value="S" class="w-4 h-4" /></td>
+          </tr>
+        `).join("");
+        p2Div.insertAdjacentHTML("beforeend", `
+          <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="font-semibold text-slate-800 mb-3">${group.title}</div>
+            <div class="overflow-x-auto bg-white">
+              <table class="w-full border-collapse border border-slate-300 text-sm">
+                <thead>
+                  <tr class="bg-slate-100">
+                    <th class="border border-slate-300 p-2 text-left">Mệnh đề</th>
+                    <th class="border border-slate-300 p-2 w-20 text-center">Đúng</th>
+                    <th class="border border-slate-300 p-2 w-20 text-center">Sai</th>
+                  </tr>
+                </thead>
+                <tbody>${rows}</tbody>
+              </table>
+            </div>
+          </div>
+        `);
+      });
+
+      const p3Div = document.getElementById("phan3-container");
+      phan3Data.forEach(item => {
+        p3Div.insertAdjacentHTML("beforeend", `
+          <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+            <p class="font-medium text-slate-800 mb-2">${item.q}</p>
+            <input id="${item.id}" type="text" placeholder="Nhập đáp số..."
+              class="w-full sm:w-64 border border-slate-300 rounded-lg px-3 py-1.5 bg-white focus:outline-none focus:border-blue-500" />
+          </div>
+        `);
+      });
+
+      if (window.MathJax && window.MathJax.typesetPromise) window.MathJax.typesetPromise();
+    });
+
+    async function nopBai() {
+      const hoTen = document.getElementById("hoTen").value.trim();
+      const lop = document.getElementById("lop").value.trim();
+      if (!hoTen || !lop) {
+        alert("Vui lòng nhập đầy đủ Họ và tên và Lớp trước khi nộp bài.");
+        return;
+      }
+
+      const labels = ["A", "B", "C", "D"];
+      const chiTiet = [];
+
+      // Phần I: 12 câu * 0,25 = 3,0 điểm
+      let dungP1 = 0;
+      phan1Data.forEach((item, idx) => {
+        const chosen = document.querySelector(`input[name="p1_${idx}"]:checked`);
+        const val = chosen ? parseInt(chosen.value, 10) : -1;
+        chiTiet.push(`${item.key}:${val >= 0 ? labels[val] : "-"}`);
+        if (val === item.ans) dungP1++;
+      });
+      const diemP1 = Number((dungP1 * 0.25).toFixed(2));
+
+      // Phần II: 3 câu * 1,0 = 3,0 điểm (1 ý: 0.1; 2 ý: 0.25; 3 ý: 0.5; 4 ý: 1.0)
+      const thangP2 = [0, 0.1, 0.25, 0.5, 1.0];
+      let diemP2 = 0;
+      let tongYP2 = 0;
+      phan2Data.forEach(group => {
+        let dungY = 0;
+        group.items.forEach(sub => {
+          const chosen = document.querySelector(`input[name="${group.id}_${sub.code}"]:checked`);
+          const val = chosen ? chosen.value : "-";
+          chiTiet.push(`${group.id}_${sub.code}:${val}`);
+          if (val === sub.ans) dungY++;
+        });
+        tongYP2 += dungY;
+        diemP2 += thangP2[dungY] || 0;
+      });
+      diemP2 = Number(diemP2.toFixed(2));
+
+      // Phần III: 3 câu * 0,5 = 1,5 điểm
+      let dungP3 = 0;
+      phan3Data.forEach((item, idx) => {
+        const raw = document.getElementById(item.id).value.trim().replace(",", ".");
+        chiTiet.push(`P3_C${idx + 1}:${raw || "-"}`);
+        const num = parseFloat(raw);
+        if (!Number.isNaN(num) && Math.abs(num - item.ans) <= 0.05) dungP3++;
+      });
+      const diemP3 = Number((dungP3 * 0.5).toFixed(2));
+
+      const tongDiem = Number((diemP1 + diemP2 + diemP3).toFixed(2));
+
+      const btn = document.getElementById("btnNop");
+      btn.disabled = true;
+      btn.textContent = "ĐANG GỬI KẾT QUẢ VỀ GOOGLE SHEET...";
+
+      if (SHEET_WEBAPP_URL && !SHEET_WEBAPP_URL.includes("YOUR_DEPLOYMENT_ID")) {
+        try {
+          await fetch(SHEET_WEBAPP_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify({
+              hoTen,
+              lop,
+              maDe: MA_DE,
+              diemP1,
+              diemP2,
+              diemP3,
+              tongDiem,
+              chiTiet: chiTiet.join(" | ")
+            })
+          });
+        } catch (err) {}
+      }
+
+      btn.textContent = "ĐÃ NỘP BÀI THÀNH CÔNG";
+      btn.classList.remove("bg-blue-600", "hover:bg-blue-700");
+      btn.classList.add("bg-emerald-600");
+
+      const box = document.getElementById("ketQuaBox");
+      box.classList.remove("hidden");
+      box.innerHTML = `
+        <h3 class="text-lg font-bold text-emerald-900 mb-2">Kết quả trắc nghiệm — ${hoTen} (${lop})</h3>
+        <ul class="list-disc ml-5 space-y-1 text-sm text-slate-800">
+          <li>Phần I: <strong>${diemP1} / 3.0</strong> (${dungP1}/12 câu đúng)</li>
+          <li>Phần II: <strong>${diemP2} / 3.0</strong> (${tongYP2}/12 ý đúng)</li>
+          <li>Phần III: <strong>${diemP3} / 1.5</strong> (${dungP3}/3 câu đúng)</li>
+        </ul>
+        <p class="text-base font-bold text-emerald-900 mt-3">Tổng điểm trắc nghiệm: ${tongDiem} / 7.5 (+ tối đa 2,5 điểm Tự luận)</p>
+      `;
+    }
+  </script>
+</body>
+</html>
