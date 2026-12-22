@@ -1,0 +1,19 @@
+{
+ "ma": "on-tap-chuong-4",
+ "tieuDe": "Ôn tập chương: Nguyên hàm – Tích phân",
+ "tronDapAn": true,
+ "rut": [
+  {
+   "nguon": "nguyen-ham",
+   "so": 4
+  },
+  {
+   "nguon": "tich-phan",
+   "so": 3
+  },
+  {
+   "nguon": "ung-dung-tich-phan",
+   "so": 3
+  }
+ ]
+}

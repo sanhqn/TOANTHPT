@@ -1,0 +1,278 @@
+{
+ "ma": "ung-dung-tich-phan",
+ "tieuDe": "Ôn tập ứng dụng tích phân",
+ "soCau": 10,
+ "tronDapAn": true,
+ "cauHoi": [
+  {
+   "id": "UD01",
+   "q": "Cho đồ thị hàm số \\(y=f(x)\\). Diện tích hình phẳng (phần có đánh dấu gạch trong hình) là:<br><img src=\"hinh/UD01.png\" alt=\"Đồ thị hàm số y = f(x) với phần gạch\" style=\"max-width:420px\">",
+   "a": [
+    "\\(S=\\displaystyle\\int_{-3}^{0}f(x)\\,dx+\\int_{0}^{4}f(x)\\,dx\\)",
+    "\\(S=\\left|\\displaystyle\\int_{-3}^{4}f(x)\\,dx\\right|\\)",
+    "\\(S=\\displaystyle\\int_{-3}^{4}f(x)\\,dx\\)",
+    "\\(S=\\displaystyle\\int_{-3}^{0}f(x)\\,dx-\\int_{0}^{4}f(x)\\,dx\\)"
+   ]
+  },
+  {
+   "id": "UD02",
+   "q": "Cho hình phẳng \\((H)\\) giới hạn bởi các đường \\(y=x^2,\\ y=0,\\ x=0,\\ x=4\\). Đường thẳng \\(y=k\\ (0<k<16)\\) chia hình \\((H)\\) thành hai phần có diện tích \\(S_1,\\ S_2\\) (hình vẽ). Tìm \\(k\\) để \\(S_1=S_2\\).<br><img src=\"hinh/UD02.png\" alt=\"Hình phẳng dưới parabol y = x² và đường thẳng y = k\" style=\"max-width:420px\">",
+   "a": [
+    "\\(k=3\\)",
+    "\\(k=8\\)",
+    "\\(k=4\\)",
+    "\\(k=5\\)"
+   ]
+  },
+  {
+   "id": "UD03",
+   "q": "Tính diện tích hình phẳng giới hạn bởi các đường \\(y=x^2\\), \\(y=-\\dfrac13x+\\dfrac43\\) và trục hoành như hình vẽ.<br><img src=\"hinh/UD03.png\" alt=\"Hình phẳng giới hạn bởi y = x², đường thẳng và trục hoành\" style=\"max-width:420px\">",
+   "a": [
+    "\\(\\dfrac73\\)",
+    "\\(\\dfrac{56}3\\)",
+    "\\(\\dfrac{39}2\\)",
+    "\\(\\dfrac{11}6\\)"
+   ]
+  },
+  {
+   "id": "UD04",
+   "q": "Tính diện tích \\(S\\) của phần hình phẳng giới hạn bởi đường Parabol đi qua gốc tọa độ và hai đoạn thẳng \\(AC\\) và \\(BC\\) như hình vẽ.<br><img src=\"hinh/UD04.png\" alt=\"Hình phẳng giới hạn bởi parabol và hai đoạn thẳng AC, BC\" style=\"max-width:420px\">",
+   "a": [
+    "\\(S=9\\)",
+    "\\(S=\\dfrac{10}3\\)",
+    "\\(S=\\dfrac{20}3\\)",
+    "\\(S=\\dfrac{25}6\\)"
+   ]
+  },
+  {
+   "id": "UD05",
+   "q": "Cho đồ thị hàm số \\(y=f(x)\\) trên đoạn \\([0;4]\\) như hình vẽ và có diện tích \\(S_1=\\dfrac{11}6,\\ S_2=\\dfrac92\\). Tính tích phân \\(I=\\displaystyle\\int_0^4 f(x)\\,dx\\).<br><img src=\"hinh/UD05.png\" alt=\"Đồ thị hàm số trên [0;4] với hai phần diện tích S1, S2\" style=\"max-width:420px\">",
+   "a": [
+    "\\(I=-\\dfrac83\\)",
+    "\\(I=\\dfrac{19}3\\)",
+    "\\(I=\\dfrac83\\)",
+    "\\(I=-\\dfrac{19}3\\)"
+   ]
+  },
+  {
+   "id": "UD06",
+   "q": "Diện tích hình phẳng giới hạn bởi các đường \\(y=4x-x^2\\) và \\(y=2x\\) là:<br><img src=\"hinh/UD06.png\" alt=\"Parabol y = 4x − x² và đường thẳng y = 2x\" style=\"max-width:420px\">",
+   "a": [
+    "\\(S=\\displaystyle\\int_0^4(2x-x^2)\\,dx\\)",
+    "\\(S=\\displaystyle\\int_0^2(x^2-2x)\\,dx\\)",
+    "\\(S=\\displaystyle\\int_0^2(2x-x^2)\\,dx\\)",
+    "\\(S=\\displaystyle\\int_0^4(x^2-2x)\\,dx\\)"
+   ]
+  },
+  {
+   "id": "UD07",
+   "q": "Cho ba đồ thị: \\(y=2^x\\), \\(y=-x+3\\) và \\(y=1\\) như hình vẽ. Diện tích hình phẳng giới hạn bởi ba đồ thị trên (phần gạch trong hình) là:<br><img src=\"hinh/UD07.png\" alt=\"Ba đồ thị y = 2^x, y = −x + 3 và y = 1\" style=\"max-width:420px\">",
+   "a": [
+    "\\(S=\\dfrac1{\\ln2}-\\dfrac12\\)",
+    "\\(S=\\dfrac1{\\ln2}+1\\)",
+    "\\(S=\\dfrac{47}{50}\\)",
+    "\\(S=\\dfrac1{\\ln2}+3\\)"
+   ]
+  },
+  {
+   "id": "UD08",
+   "q": "Tính diện tích \\(S\\) của phần hình phẳng gạch sọc (như hình vẽ) giới hạn bởi đồ thị hàm số bậc ba \\(y=ax^3+bx^2+cx+d\\) và trục hoành.<br><img src=\"hinh/UD08.png\" alt=\"Đồ thị hàm số bậc ba và phần gạch sọc\" style=\"max-width:420px\">",
+   "a": [
+    "\\(S=\\dfrac{31}5\\pi\\)",
+    "\\(S=\\dfrac{27}4\\)",
+    "\\(\\dfrac{19}3\\)",
+    "\\(\\dfrac{31}5\\)"
+   ]
+  },
+  {
+   "id": "UD09",
+   "q": "Cho đồ thị hàm số \\(y=f(x)\\) trên đoạn \\([-2;2]\\) như hình vẽ bên và có diện tích \\(S_1=S_2=\\dfrac{22}{15},\\ S_3=\\dfrac{76}{15}\\). Tính tích phân \\(I=\\displaystyle\\int_{-2}^{2}f(x)\\,dx\\).<br><img src=\"hinh/UD09.png\" alt=\"Đồ thị trên [−2;2] với ba phần diện tích S1, S2, S3\" style=\"max-width:420px\">",
+   "a": [
+    "\\(I=\\dfrac{32}{15}\\)",
+    "\\(I=8\\)",
+    "\\(I=\\dfrac{18}5\\)",
+    "\\(I=-\\dfrac{32}{15}\\)"
+   ]
+  },
+  {
+   "id": "UD10",
+   "q": "Parabol \\(y=\\dfrac{x^2}{2}\\) chia hình tròn có tâm là gốc tọa độ, bán kính bằng \\(2\\sqrt2\\) thành hai phần có diện tích là \\(S_1\\) và \\(S_2\\), trong đó \\(S_1<S_2\\). Tìm tỉ số \\(\\dfrac{S_1}{S_2}\\).",
+   "a": [
+    "\\(\\dfrac{3\\pi+2}{21\\pi-2}\\)",
+    "\\(\\dfrac{3\\pi+2}{9\\pi-2}\\)",
+    "\\(\\dfrac{3\\pi+2}{12\\pi}\\)",
+    "\\(\\dfrac{9\\pi-2}{3\\pi+2}\\)"
+   ]
+  },
+  {
+   "id": "UD11",
+   "q": "Tính diện tích \\(S\\) của hình phẳng giới hạn bởi các đường \\(y^2+x-5=0,\\ x+y-3=0\\).",
+   "a": [
+    "\\(S=3\\)",
+    "\\(S=4\\)",
+    "\\(S=4{,}5\\)",
+    "\\(S=5\\)"
+   ]
+  },
+  {
+   "id": "UD12",
+   "q": "Cho hình phẳng \\((H)\\) giới hạn bởi các đường \\(x=\\sqrt{2y+1}\\), trục hoành, trục tung và đường \\(y=4\\). Tìm giá trị của \\(m\\) \\((0<m<4)\\) để đường thẳng \\(y=m\\) chia hình phẳng \\((H)\\) thành hai phần có diện tích bằng nhau.",
+   "a": [
+    "\\(\\dfrac{\\sqrt[3]{14}-1}2\\)",
+    "\\(\\dfrac{\\sqrt[3]{14}+1}2\\)",
+    "\\(\\dfrac{\\sqrt[3]{196}+1}2\\)",
+    "\\(\\dfrac{\\sqrt[3]{196}-1}2\\)"
+   ]
+  },
+  {
+   "id": "UD13",
+   "q": "Một khuôn viên dạng nửa hình tròn có đường kính bằng \\(4\\sqrt5\\) (m). Trên đó người thiết kế hai phần để trồng hoa có dạng của một cánh hoa hình parabol có đỉnh trùng với tâm nửa hình tròn và hai đầu mút của cánh hoa nằm trên nửa đường tròn (phần tô màu), cách nhau một khoảng bằng \\(4\\) (m), phần còn lại của khuôn viên (phần không tô màu) dành để trồng cỏ Nhật Bản. Biết các kích thước cho như hình vẽ và kinh phí để trồng cỏ Nhật Bản là \\(100.000\\) đồng/m². Hỏi cần bao nhiêu tiền để trồng cỏ Nhật Bản trên phần đất đó? (Số tiền được làm tròn đến hàng nghìn)<br><img src=\"hinh/UD13.png\" alt=\"Khuôn viên nửa hình tròn có cánh hoa hình parabol\" style=\"max-width:420px\">",
+   "a": [
+    "3.895.000 (đồng)",
+    "1.948.000 (đồng)",
+    "2.388.000 (đồng)",
+    "1.194.000 (đồng)"
+   ]
+  },
+  {
+   "id": "UD14",
+   "q": "Thầy Hiền muốn làm cửa rào sắt có hình dạng và kích thước như hình vẽ bên, biết đường cong phía trên là một Parabol. Giá \\(1\\,\\mathrm{m^2}\\) của rào sắt là \\(700.000\\) đồng. Hỏi Thầy Hiền phải trả bao nhiêu tiền để làm cái cửa sắt như vậy (làm tròn đến hàng phần nghìn).<br><img src=\"hinh/UD14.png\" alt=\"Cửa rào sắt có phần trên là parabol\" style=\"max-width:420px\">",
+   "a": [
+    "6.520.000 đồng",
+    "6.320.000 đồng",
+    "6.417.000 đồng",
+    "6.620.000 đồng"
+   ]
+  },
+  {
+   "id": "UD15",
+   "q": "Cho \\(y=f(x)\\) là hàm số liên tục trên đoạn \\([a;b]\\). Hình phẳng giới hạn bởi các đường \\(y=f(x),\\ y=0,\\ x=a\\) và \\(x=b\\) quay quanh trục \\(Ox\\) tạo thành một khối tròn xoay có thể tích \\(V\\). Khẳng định nào sau đây là đúng?",
+   "a": [
+    "\\(V=\\pi\\displaystyle\\int_a^b\\left|f(x)\\right|dx\\)",
+    "\\(V=\\pi\\displaystyle\\int_a^b\\left[f(x)\\right]^2dx\\)",
+    "\\(V=\\displaystyle\\int_a^b\\left[f(x)\\right]^2dx\\)",
+    "\\(V=\\displaystyle\\int_a^b\\left|f(x)\\right|dx\\)"
+   ]
+  },
+  {
+   "id": "UD16",
+   "q": "Thể tích vật thể tròn xoay khi quay hình phẳng giới hạn bởi các đường \\(y=\\dfrac x4,\\ y=0,\\ x=1,\\ x=4\\) quanh trục \\(Ox\\) là",
+   "a": [
+    "\\(6\\pi\\)",
+    "\\(\\dfrac{21\\pi}{16}\\)",
+    "\\(12\\pi\\)",
+    "\\(8\\pi\\)"
+   ]
+  },
+  {
+   "id": "UD17",
+   "q": "Cho hình phẳng giới hạn bởi các đường \\(y=-2+\\sqrt x\\), trục \\(Ox\\) và hai đường thẳng \\(x=1;\\ x=4\\) quay quanh trục \\(Ox\\) tạo thành khối tròn xoay. Tính thể tích \\(V\\) của khối tròn xoay.",
+   "a": [
+    "\\(V=\\dfrac{32}3\\pi\\)",
+    "\\(V=\\dfrac43\\pi\\)",
+    "\\(V=\\dfrac{229}6\\pi\\)",
+    "\\(V=\\dfrac56\\pi\\)"
+   ]
+  },
+  {
+   "id": "UD18",
+   "q": "Thể tích \\(V\\) của khối tròn xoay khi cho hình phẳng giới hạn bởi parabol \\((P):y=x^2\\) và đường thẳng \\(d:y=x\\) quay xung quanh trục \\(Ox\\) được xác định bởi công thức nào sau đây?",
+   "a": [
+    "\\(V=\\pi\\displaystyle\\int_0^1(x^2-x)^2\\,dx\\)",
+    "\\(V=\\pi\\displaystyle\\int_0^1x^2\\,dx+\\pi\\int_0^1x^4\\,dx\\)",
+    "\\(V=\\pi\\displaystyle\\int_0^1x^2\\,dx-\\pi\\int_0^1x^4\\,dx\\)",
+    "\\(V=\\pi\\displaystyle\\int_0^1(x-x^2)\\,dx\\)"
+   ]
+  },
+  {
+   "id": "UD19",
+   "q": "Tính thể tích của vật thể tròn xoay khi quay hình \\((H)\\) quanh \\(Ox\\) với \\((H)\\) được giới hạn bởi đồ thị hàm số \\(y=\\sqrt{4x-x^2}\\) và trục hoành.",
+   "a": [
+    "\\(\\dfrac{35\\pi}3\\)",
+    "\\(\\dfrac{31\\pi}3\\)",
+    "\\(\\dfrac{32\\pi}3\\)",
+    "\\(\\dfrac{34\\pi}3\\)"
+   ]
+  },
+  {
+   "id": "UD20",
+   "q": "Cho \\((H)\\) là hình phẳng giới hạn bởi đồ thị hàm số \\(y=\\ln x\\), trục \\(Ox\\) và đường thẳng \\(x=2\\). Thể tích của khối tròn xoay thu được khi quay hình \\((H)\\) xung quanh trục \\(Ox\\) bằng",
+   "a": [
+    "\\(2\\ln^22-4\\ln2+2\\)",
+    "\\(\\pi\\left(2\\ln^22-4\\ln2+2\\right)\\)",
+    "\\(\\pi^2\\left(2\\ln^22-4\\ln2+2\\right)\\)",
+    "\\(-\\pi\\left(2\\ln^22-4\\ln2+2\\right)\\)"
+   ]
+  },
+  {
+   "id": "UD21",
+   "q": "Tính thể tích \\(V\\) của phần vật thể giới hạn bởi hai mặt phẳng \\(x=1\\) và \\(x=3\\), biết rằng khi cắt vật thể bởi mặt phẳng vuông góc với trục \\(Ox\\) tại điểm có hoành độ \\(x\\) \\((1\\le x\\le3)\\) thì được thiết diện là một hình chữ nhật có độ dài hai cạnh là \\(3x\\) và \\(\\sqrt{3x^2-2}\\).",
+   "a": [
+    "\\(V=32+2\\sqrt{15}\\)",
+    "\\(V=\\dfrac{124\\pi}3\\)",
+    "\\(V=\\dfrac{124}3\\)",
+    "\\(V=(32+2\\sqrt{15})\\pi\\)"
+   ]
+  },
+  {
+   "id": "UD22",
+   "q": "Gọi \\(B\\) là phần vật thể giới hạn bởi hai mặt phẳng \\(x=0\\) và \\(x=\\dfrac\\pi2\\). Tính thể tích \\(V\\) của \\(B\\). Biết rằng thiết diện của vật thể bị cắt bởi mặt phẳng vuông góc với trục \\(Ox\\) tại điểm có hoành độ \\(x\\) (với \\(0\\le x\\le\\dfrac\\pi2\\)) là một nửa hình tròn có bán kính bằng \\(\\sin x\\).",
+   "a": [
+    "\\(V=\\dfrac\\pi4\\)",
+    "\\(V=\\dfrac\\pi8\\)",
+    "\\(V=\\dfrac{\\pi^2}4\\)",
+    "\\(V=\\dfrac{\\pi^2}8\\)"
+   ]
+  },
+  {
+   "id": "UD23",
+   "q": "Một hình cầu có bán kính \\(6\\,\\mathrm{dm}\\), người ta cắt bỏ hai phần bằng hai mặt phẳng song song và cùng vuông góc với đường kính để làm mặt xung quanh của một chiếc lu chứa nước (như hình vẽ). Tính thể tích \\(V\\) mà chiếc lu chứa được biết mặt phẳng cách tâm mặt cầu \\(4\\,\\mathrm{dm}\\).<br><img src=\"hinh/UD23.png\" alt=\"Hình cầu bị cắt bởi hai mặt phẳng song song\" style=\"max-width:420px\">",
+   "a": [
+    "\\(V=\\dfrac{736}3\\pi\\ (\\mathrm{dm}^3)\\)",
+    "\\(V=192\\pi\\ (\\mathrm{dm}^3)\\)",
+    "\\(V=\\dfrac{368}3\\pi\\ (\\mathrm{dm}^3)\\)",
+    "\\(V=288\\pi\\ (\\mathrm{dm}^3)\\)"
+   ]
+  },
+  {
+   "id": "UD24",
+   "q": "Từ một khúc gỗ hình trụ có đường kính \\(30\\,\\mathrm{cm}\\), người ta cắt khúc gỗ bởi một mặt phẳng đi qua đường kính đáy và nghiêng với đáy một góc \\(45^\\circ\\) để lấy một hình nêm (hình bên trái minh họa cách cắt, hình bên phải là hình nêm). Kí hiệu \\(V\\) là thể tích của hình nêm. Tính \\(V\\).<br><img src=\"hinh/UD24.png\" alt=\"Khúc gỗ hình trụ và hình nêm\" style=\"max-width:420px\">",
+   "a": [
+    "\\(V=2250\\ (\\mathrm{cm}^3)\\)",
+    "\\(V=\\dfrac{225\\pi}4\\ (\\mathrm{cm}^3)\\)",
+    "\\(V=1250\\ (\\mathrm{cm}^3)\\)",
+    "\\(V=1350\\ (\\mathrm{cm}^3)\\)"
+   ]
+  },
+  {
+   "id": "UD25",
+   "q": "Trong chương trình nông thôn mới, tại xã Vĩnh Ngọc - Nha Trang có xây một cây cầu bằng bê tông như hình vẽ. Tính thể tích khối bê tông để đổ đủ cây cầu. (Đường cong trong hình vẽ là các đường Parabol).<br><img src=\"hinh/UD25.png\" alt=\"Cây cầu bê tông, mặt cắt là hai parabol\" style=\"max-width:420px\">",
+   "a": [
+    "\\(19\\,\\mathrm{m}^3\\)",
+    "\\(21\\,\\mathrm{m}^3\\)",
+    "\\(18\\,\\mathrm{m}^3\\)",
+    "\\(40\\,\\mathrm{m}^3\\)"
+   ]
+  },
+  {
+   "id": "UD26",
+   "q": "Thành phố Nha Trang định xây cây cầu bắc ngang con sông dài 500m, biết rằng người ta định xây cầu có 10 nhịp cầu hình dạng parabol, mỗi nhịp cách nhau 40m, biết 2 bên đầu cầu và giữa mỗi nhịp nối người ta xây 1 chân trụ rộng 5m. Bề dày nhịp cầu không đổi là 20cm. Biết 1 nhịp cầu như hình vẽ. Hỏi lượng bê tông để xây các nhịp cầu là bao nhiêu (bỏ qua diện tích cốt sắt trong mỗi nhịp cầu)<br><img src=\"hinh/UD26.png\" alt=\"Một nhịp cầu hình parabol\" style=\"max-width:420px\">",
+   "a": [
+    "\\(20\\,\\mathrm{m}^3\\)",
+    "\\(50\\,\\mathrm{m}^3\\)",
+    "\\(40\\,\\mathrm{m}^3\\)",
+    "\\(100\\,\\mathrm{m}^3\\)"
+   ]
+  },
+  {
+   "id": "UD27",
+   "q": "Một vật có kích thước và hình dáng như hình vẽ dưới đây. Đáy là hình tròn giới hạn bởi đường tròn \\(x^2+y^2=16\\) (nằm trong mặt phẳng \\(Oxy\\)), cắt vật bởi các mặt phẳng vuông góc với trục \\(Ox\\) ta được thiết diện là tam giác đều. Thể tích của vật thể là:<br><img src=\"hinh/UD27.png\" alt=\"Vật thể có đáy là hình tròn\" style=\"max-width:420px\">",
+   "a": [
+    "\\(V=\\dfrac{256\\sqrt3}3\\)",
+    "\\(V=\\dfrac{256}3\\)",
+    "\\(V=\\dfrac{32\\sqrt3}3\\)",
+    "\\(V=\\dfrac{32}3\\)"
+   ]
+  }
+ ]
+}

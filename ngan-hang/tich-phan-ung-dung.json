@@ -1,0 +1,15 @@
+{
+ "ma": "tich-phan-ung-dung",
+ "tieuDe": "Ôn tập tích phân và ứng dụng tích phân",
+ "tronDapAn": true,
+ "rut": [
+  {
+   "nguon": "tich-phan",
+   "so": 4
+  },
+  {
+   "nguon": "ung-dung-tich-phan",
+   "so": 6
+  }
+ ]
+}

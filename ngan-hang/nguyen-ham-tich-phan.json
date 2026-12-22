@@ -1,0 +1,15 @@
+{
+ "ma": "nguyen-ham-tich-phan",
+ "tieuDe": "Ôn tập nguyên hàm – tích phân",
+ "tronDapAn": true,
+ "rut": [
+  {
+   "nguon": "nguyen-ham",
+   "so": 7
+  },
+  {
+   "nguon": "tich-phan",
+   "so": 3
+  }
+ ]
+}
