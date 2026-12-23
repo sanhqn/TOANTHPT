@@ -54,7 +54,7 @@ input[type=text]:focus{border-color:var(--accent);outline:none}
 </head>
 <body>
 <div class="wrap">
-  <a class="back" href="./">‹ Về trang chủ</a>
+  <a class="back" id="vtc" href="./">‹ Về trang chủ</a>
   <h1 id="tt">Đang tải đề…</h1>
   <p class="sub" id="mt"></p>
 
@@ -127,10 +127,10 @@ async function init() {
   try { const h = JSON.parse(localStorage.getItem("hs") || "{}"); $("ten").value = h.ten || ""; $("lop").value = h.lop || ""; } catch (e) {}
   batDau();
 }
-const fixImg = s => String(s || "").replace(/src=["'](?:\.\/|ngan-hang\/)?([^"']+)["']/gi, 'src="$1"');
+
 function theCau(c, i) {
-  return `<article class="card cau" id="c${i}"><h3>Câu ${i + 1}</h3><div class="q">${fixImg(c.q)}</div>` +
-    c.opts.map((o, j) => `<label class="op"><input type="radio" name="q${i}" value="${o.goc}"><span class="L">${"ABCD"[j]}.</span><span class="t">${fixImg(o.t)}</span></label>`).join("") + `</article>`;
+  return `<article class="card cau" id="c${i}"><h3>Câu ${i + 1}</h3><div class="q">${c.q}</div>` +
+    c.opts.map((o, j) => `<label class="op"><input type="radio" name="q${i}" value="${o.goc}"><span class="L">${"ABCD"[j]}.</span><span class="t">${o.t}</span></label>`).join("") + `</article>`;
 }
 
 function batDau() {
@@ -192,10 +192,10 @@ function ketQua(out) {
     const dungSet = r.dung ? [ch] : (r.dapAn ? r.dapAn.split("") : []);
     const ops = c.opts.map((o, j) => {
       const cls = dungSet.includes(o.goc) ? "dung" : (ch === o.goc ? "sai" : "");
-      return `<div class="op ${cls}"><span class="L">${"ABCD"[j]}.</span><span class="t">${fixImg(o.t)}</span></div>`;
+      return `<div class="op ${cls}"><span class="L">${"ABCD"[j]}.</span><span class="t">${o.t}</span></div>`;
     }).join("");
     const nhan = r.dung ? "Đúng" : (ch ? "Sai" : "Chưa trả lời");
-    return `<article class="card cau ${r.dung ? "d" : "s"}"><h3>Câu ${i + 1} · ${nhan}</h3><div class="q">${fixImg(c.q)}</div>${ops}</article>`;
+    return `<article class="card cau ${r.dung ? "d" : "s"}"><h3>Câu ${i + 1} · ${nhan}</h3><div class="q">${c.q}</div>${ops}</article>`;
   }).join("");
   $("toast").hidden = true; clearTimeout(msg.h);
   hien("s3"); math($("rv")); window.scrollTo(0, 0);
@@ -203,6 +203,14 @@ function ketQua(out) {
 
 $("nop").onclick = nop;
 $("lai").onclick = batDau;
+/* Hình không thấy ở hinh/ thì thử tiếp ngan-hang/ rồi cùng thư mục với trang (cho phép nhiều cách xếp file) */
+document.addEventListener("error", e => {
+  const im = e.target;
+  if (!im || im.tagName !== "IMG") return;
+  const ten = (im.getAttribute("src") || "").split("/").pop(), thu = +(im.dataset.thu || 0), ds = ["ngan-hang/" + ten, ten];
+  if (thu < ds.length) { im.dataset.thu = thu + 1; im.src = ds[thu]; }
+}, true);
+$("vtc").href = /\/ngan-hang\/[^\/]*$/.test(location.pathname) ? "../" : "./";
 window.addEventListener("load", init);
 </script>
 </body>
